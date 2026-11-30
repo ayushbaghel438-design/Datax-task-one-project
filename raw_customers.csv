@@ -1,0 +1,1061 @@
+Customer ID,Full Name,Gender ,Age,Country,Annual Income (k$),Spending Score (1-100),Signup Date,Membership,Email
+1393,Aditya Gupta, Male,69,India,16,80,"September 14, 2022",Silver,aditya.gupta1393@example.com
+1977,rahul singh,MALE,66,India,86,93,02-03-2024,Silver,rahul.singh1977@example.com
+1458,Olivia Patel,F,41,India,19,39,11 Oct 2023,Platinum,olivia.patel1458@example.com
+1240,Liam Gupta,female,20,India ,45,90,30-09-2022,Platinum,liam.gupta1240@example.com
+1441,Diya Johnson,FEMALE,58,India,"$55,000",52,2024/04/15,Silver,diya.johnson1441@example.com
+1684,Olivia Sharma,female,59,India ,23,43,"April 01, 2024",Gold,olivia.sharma1684@example.com
+1144,  ARJUN SHARMA , Male,61,Canada,"$71,000",56,"August 22, 2024",Silver,arjun.sharma1144@example.com
+1059,Neha Patel,f,40,USA,40,26,"October 03, 2023",Platinum,neha.patel1059@example.com
+1412,  AARAV VERMA ,m,47,AUS,88,47,2023/02/21,Silver,aarav.verma1412@example.com
+1880,Olivia Singh,Female ,,USA,"$109,000",50,08/20/2023,Silver,olivia.singh1880@example.com
+1919,isha patel,MALE,41,USA,120,68,20 Mar 2022,Silver,
+1304,Kavya Joshi,f,64,India,19,42,2023/08/22,Silver,kavya.joshi1304@example.com
+1315,arjun davis,MALE,64,India,108,41,"May 02, 2024",Platinum,arjun.davis1315@example.com
+1361,Rohan Joshi,FEMALE,22,USA,15,65,"September 17, 2023",Silver,rohan.joshi1361@example.com
+1052,Amit Singh,Male,36,India,64,15,22-05-2022,Gold,amit.singh1052@example.com
+1028,Olivia Reddy,F,32,india,70,10,2023/11/30,Platinum,olivia.reddy1028@example.com
+1634,Pooja Singh,male,63,US,36,28,08 Jan 2024,Gold,pooja.singh1634@example.com
+1563,Kavya Davis,male,30,Canada,17,78,2023/04/20,Gold,kavya.davis1563@example.com
+1841,Liam Johnson,MALE,40,India,110,78,11-10-2022,Gold,NA
+1506,Kavya Verma,MALE,30,usa,62,83,09/28/2022,Gold,kavya.verma1506@example.com
+1875,Rahul Verma,Female,39,australia,38,71,20-03-2023,Silver,rahul.verma1875@example.com
+1165,Olivia Sharma,male,44,IND,104,36,07-09-2022,Gold,olivia.sharma1165@example.com
+1058,Liam Khan,M,58,IND,81,NA,08/26/2023,Platinum,liam.khan1058@example.com
+1455,Priya Verma,F,47,India,"$91,000",31,11-04-2023,Gold,priya.verma1455@example.com
+1386,Isha Davis,MALE,30,India,105,87,08 Jul 2023,Silver,isha.davis1386@example.com
+1194,Olivia Patel, Male,54,Australia,19,9,2022/03/25,Platinum,olivia.patel1194@example.com
+1190,Karan Verma,MALE,NA,USA,127,30,11 Apr 2023,Silver,karan.verma1190@example.com
+1497,Aditya Patel,male,46,Canada,NA,77,05 Sep 2023,Platinum,aditya.patel1497@example.com
+1788,Rohan Smith,female,23,USA,16,61,29 Jan 2022,Gold,rohan.smith1788@example.com
+1999,  RAHUL SINGH ,Female,32,Canada,99,75,21 Feb 2023,Silver,nan
+1784,Amit Johnson,Male,67,INDIA,109,98,30 Nov 2023,Gold,amit.johnson1784@example.com
+1754,Rohan Singh,F,38,Canada,124,28,01/11/2022,Silver,rohan.singh1754@example.com
+1645,Neha Verma,FEMALE,24,India,18,61,"March 08, 2024",Silver,NA
+1853,Aditya Johnson,Female,41,USA,28,26,09 Nov 2023,Silver,aditya.johnson1853@example.com
+1592,Pooja Singh,f,36,India,19,58,"August 24, 2024",Gold,pooja.singh1592@example.com
+1872,sneha khan,male,28,india,"$134,000",47,2023/07/16,Silver,sneha.khan1872@example.com
+1350,aditya joshi,MALE,48,India,58,58,10 Nov 2023,Platinum,aditya.joshi1350@example.com
+1570,John Joshi,female,69,india,40,22,2022/07/10,Gold,john.joshi1570@example.com
+1074,  SNEHA KHAN ,m,45,Australia,132,78,10 Sep 2023,Silver,sneha.khan1074@example.com
+1772,Aarav Verma,FEMALE,-,uk,110,22,"November 17, 2023",Silver,aarav.verma1772@example.com
+1838,Kavya Joshi,MALE,33,India,23,4,"February 27, 2022",Gold,kavya.joshi1838@example.com
+1005,Emma Verma,Male,24,usa,115,77,2023/04/13,Gold,emma.verma1005@example.com
+1247,Liam Patel,Female ,62,USA,49,58,2024/03/01,Silver,liam.patel1247@example.com
+1465,Ananya Patel,m,62,USA,70,20,12-05-2022,Gold,ananya.patel1465@example.com
+1594,Pooja Brown,Female,18,India,106,63,2024/01/27,Gold,pooja.brown1594@example.com
+1158,Vivaan Smith,FEMALE,62,India,52,13,01 Sep 2023,Platinum,vivaan.smith1158@example.com
+1120,Kavya Khan, Male,43,Canada,21,4,27 Sep 2022,Gold,kavya.khan1120@example.com
+1948,  POOJA VERMA , Male,65,Australia,"$79,000",50,2023/02/14,Silver,pooja.verma1948@example.com
+1823,Liam Khan,m,33 yrs,USA,128,N/A,2024/09/24,Silver,liam.khan1823@example.com
+1811,Aarav Joshi, Male,30,India,40,67,03/27/2024,Gold,aarav.joshi1811@example.com
+1129,Rahul Verma,f,NA,USA,83,68,11/16/2022,Silver,rahul.verma1129@example.com
+1797,Aarav Patel,F,,USA,77,86,2022/03/18,Platinum,aarav.patel1797@example.com
+1469,Emma Verma,M,58,United Kingdom,126,NA,"May 30, 2023",Platinum,emma.verma1469@example.com
+1725,Sneha Joshi,f,45,IND,51,nan,03 Oct 2022,Platinum,sneha.joshi1725@example.com
+1066,Aditya Khan,M,38,Australia,58,69,"September 11, 2022",Gold,aditya.khan1066@example.com
+1122,Ananya Johnson,N/A,22,India,133,62,2023/08/21,Platinum,ananya.johnson1122@example.com
+1994,Neha Sharma,MALE,51,India,84,65,2023/12/19,Silver,neha.sharma1994@example.com
+1639,  KARAN JOSHI ,f,27,India,"$91,000",11,03/02/2024,Platinum,karan.joshi1639@example.com
+1821,Pooja Verma,M,34,AUS,82,61,28 Feb 2024,Silver,pooja.verma1821@example.com
+1169,john reddy,Male,69,Canada,78,35,30 Mar 2024,Gold,john.reddy1169@example.com
+1920,Olivia Singh,FEMALE,45,Australia,80,91,"March 02, 2024",Gold,olivia.singh1920@example.com
+1762,emma sharma,f,39,india,120,17,14-10-2022,Platinum,emma.sharma1762@example.com
+1217,Emma Khan,MALE,44,India,76,78,15-03-2023,Gold,emma.khan1217@example.com
+1682,Amit Verma,Male,18,Canada,36,78,12/07/2022,Platinum,amit.verma1682@example.com
+1760,Pooja Smith,Female,48,Australia,101,1,12-08-2024,Gold,pooja.smith1760@example.com
+1202,Karan Singh,Female ,42,USA,108,41,"August 11, 2024",Silver,karan.singh1202@example.com
+1100,rohan davis,Male,NA,NA,57,30,06 Sep 2022,Platinum,rohan.davis1100@example.com
+1791,Sneha Johnson,M,48,United Kingdom,39,73,05/13/2024,Platinum,sneha.johnson1791@example.com
+1062,vivaan verma,FEMALE,,USA,17,62,2024/02/29,Silver,vivaan.verma1062@example.com
+1991,Kavya Gupta,MALE,45,IND,96,5,26 Jul 2023,Silver,kavya.gupta1991@example.com
+1843,Rahul Singh,female,60,india,27,55,2023/05/15,Platinum,rahul.singh1843@example.com
+1198,Vivaan Verma,male,69,usa,30,94,"September 15, 2022",Platinum,vivaan.verma1198@example.com
+1513,Arjun Smith,F,56,USA,30,90,"March 29, 2022",Gold,arjun.smith1513@example.com
+1839,Liam Brown,m,-,United Kingdom,121,28,03/06/2022,Platinum,liam.brown1839@example.com
+1771,Diya Davis,f,35,USA,51,33,"July 17, 2023",Silver,diya.davis1771@example.com
+1783,  ADITYA GUPTA ,male,19,India,57,88,02/02/2023,Platinum,aditya.gupta1783@example.com
+1392,Rahul Patel,male,45,Canada,116,17,01/24/2023,Gold,rahul.patel1392@example.com
+1947,Olivia Smith,female,26,India,61,26,14 Apr 2023,Platinum,olivia.smith1947@example.com
+1305,karan patel,female,49,Canada,98,24,"October 28, 2022",Platinum,N/A
+1672,Olivia Khan,f,47,USA,101,64,"December 18, 2022",Gold,-
+1148,Emma Johnson,m,57,Canada,121,82,-,Gold,emma.johnson1148@example.com
+1363,Isha Brown,M,999,USA,77,58,2024/01/30,Silver,isha.brown1363@example.com
+1265,Liam Gupta,F,30,USA,89,83,24-06-2023,Gold,liam.gupta1265@example.com
+1407,Priya Davis,MALE,36,Australia,47,73,12-01-2024,Platinum,nan
+1337,Diya Brown,female,51,india,109,74,"June 25, 2023",Platinum,diya.brown1337@example.com
+1451,Liam Johnson,female,33 yrs,Canada,122,26,28-02-2024,Platinum,liam.johnson1451@example.com
+1528,Kavya Verma,M,25,india,26,32,23-04-2023,Silver,kavya.verma1528@example.com
+1996,Ananya Reddy,,18,United Kingdom,41,21,2024/01/29,Gold,ananya.reddy1996@example.com
+1890,John Verma,M,41,India,75,29,"May 28, 2024",Silver,john.verma1890@example.com
+1782,Vivaan Johnson,FEMALE,35,United Kingdom,89,15,2022/05/19,Silver,vivaan.johnson1782@example.com
+1675,Amit Joshi,female,55,U.K.,119,49,17-07-2023,Platinum,amit.joshi1675@example.com
+1008,Aditya Patel,Female,44,india,96,83,"January 16, 2024",Gold,aditya.patel1008@example.com
+1662,Vivaan Gupta,Female,49,USA,87,22,02 Aug 2024,Gold,vivaan.gupta1662@example.com
+1233,Rahul Gupta, Male,68,India,90,30,01-06-2022,Gold,rahul.gupta1233@example.com
+1720,  ADITYA SINGH ,f,44,Canada,"$33,000",46,29-10-2023,Silver,aditya.singh1720@example.com
+1239,Karan Singh,m,33,India,109,91,09/24/2024,Silver,karan.singh1239@example.com
+1715,Pooja Johnson,female,51,IND,18,95,"July 23, 2024",Silver,pooja.johnson1715@example.com
+1746,emma reddy, Male,68,USA,-,3,"May 05, 2024",Silver,emma.reddy1746@example.com
+1071,Ananya Johnson,female,53,canada,27,91,05/09/2022,Silver,N/A
+1724,Olivia Smith,m,56,usa,21,53,"December 13, 2022",Silver,olivia.smith1724@example.com
+1714,kavya khan,f,56,canada,76,66,07/15/2023,Platinum,kavya.khan1714@example.com
+1459,John Khan,Female ,31,Australia,29,52,12/13/2022,Silver,NA
+1291,Pooja Patel,F,30,IND,23,83,10 Feb 2023,Platinum,pooja.patel1291@example.com
+1312,Rahul Smith,f,36,australia,"$122,000",50,28 Nov 2022,Silver,rahul.smith1312@example.com
+1984,Aditya Davis,FEMALE,57,india,65,82,"January 03, 2022",Gold,aditya.davis1984@example.com
+1195,Rahul Patel,female,45,Canada,85,37,2022/11/18,Platinum,rahul.patel1195@example.com
+1939,Diya Sharma, Male,67,IND,51,99,04 Mar 2024,Silver,diya.sharma1939@example.com
+1962,Priya Brown,male,69,India,78,61,2023/03/19,Silver,priya.brown1962@example.com
+1049,Rohan Brown,FEMALE,52,CAN,56,29,"June 25, 2022",Platinum,rohan.brown1049@example.com
+1271,Rahul Joshi,M,37,Australia,114,19,22-05-2023,Silver,rahul.joshi1271@example.com
+1084,Emma Smith,FEMALE,46,Canada,113,44,13 Jul 2024,Gold,emma.smith1084@example.com
+1124,Pooja Khan,male,30,India,48,68,18 Mar 2023,Gold,pooja.khan1124@example.com
+1987,Vivaan Patel,N/A,61,IND,135,91,06/14/2023,Platinum,vivaan.patel1987@example.com
+1088,Neha Gupta,M,69 yrs,United Kingdom,131,25,2023/03/24,Silver,
+1590,Vivaan Gupta,F,,India,52,84,02 May 2023,Gold,vivaan.gupta1590@example.com
+1156,  KAVYA SMITH ,f,48,India,38,86,2023/09/03,Silver,kavya.smith1156@example.com
+1727,Pooja Verma,Female ,67,India,27,52,13 May 2024,Silver,pooja.verma1727@example.com
+1302,  EMMA JOSHI ,Female,38,United States,97,99,01-01-2022,Silver,emma.joshi1302@example.com
+1319,rahul smith,F,41,United Kingdom,121,,11-04-2023,Gold,rahul.smith1319@example.com
+1905,Isha Singh,m,35,usa,NA,19,10/02/2023,Gold,isha.singh1905@example.com
+1650,Karan Brown,female,61,Canada,47,98,"August 28, 2023",Platinum,karan.brown1650@example.com
+1082,rohan singh,male,69,Australia,50,51,"January 15, 2023",Platinum,rohan.singh1082@example.com
+1916,Amit Gupta,Male,44,India,27,2,21-06-2024,Platinum,amit.gupta1916@example.com
+1500,Karan Brown, Male,61,USA,N/A,4,2023/04/18,Silver,karan.brown1500@example.com
+1932,vivaan khan,FEMALE,43,United States,106,54,04-03-2024,Silver,vivaan.khan1932@example.com
+1940,Sneha Joshi,Female ,28,India,nan,19,08/24/2024,Silver,sneha.joshi1940@example.com
+1086,Rahul Joshi,FEMALE,61,United Kingdom,94,34,04 Feb 2024,Platinum,rahul.joshi1086@example.com
+1816,Ananya Khan,-,23,USA,52,6,"September 09, 2022",Platinum,ananya.khan1816@example.com
+1972,Karan Davis,M,65,australia,62,24,20-01-2024,Silver,karan.davis1972@example.com
+1331,Priya Gupta,Female,NA,United Kingdom,38,56,03/06/2022,Silver,priya.gupta1331@example.com
+1447,Vivaan Gupta, Male,66,Australia,53,67,16-10-2022,Silver,vivaan.gupta1447@example.com
+1329,Emma Brown,Male,53,India,21,19,19 Mar 2022,Gold,emma.brown1329@example.com
+1978,Vivaan Reddy,f,35,Australia,28,16,28-07-2022,Platinum,vivaan.reddy1978@example.com
+1529,  AARAV JOHNSON ,F,19,India ,70,3,2024/04/20,Platinum,nan
+1881,Rahul Verma,m,38,USA,62,16,,Gold,rahul.verma1881@example.com
+1236,John Khan,f,36,INDIA,19,86,"November 05, 2023",Silver,-
+1453,Diya Brown,M,20,Canada,74,84,08 Sep 2024,-,diya.brown1453@example.com
+1029,Liam Patel,f,NA,United Kingdom,101,70,06/13/2023,Gold,NA
+1702,Vivaan Singh,Female,27,australia,22,38,"February 02, 2022",Gold,vivaan.singh1702@example.com
+1256,Sneha Smith,male,-5,Canada,55,34,2022/05/09,Platinum,sneha.smith1256@example.com
+1207,Diya Smith,Female,44,USA,"$128,000",70,2023/12/08,Platinum,diya.smith1207@example.com
+1211,Diya Sharma,MALE,50,U.K.,nan,11,01 Mar 2022,Platinum,diya.sharma1211@example.com
+1031,Priya Gupta, Male,43,USA,82,32,26 May 2024,Platinum,priya.gupta1031@example.com
+1289,Diya Johnson,female,23,INDIA,110,27,29-09-2022,Gold,diya.johnson1289@example.com
+1379,John Johnson,m,44,USA,35,49,30 Jul 2023,Gold,john.johnson1379@example.com
+1250,  JOHN SMITH ,male,68 yrs,,62,57,10-07-2022,Platinum,NA
+1879,karan davis,Female,55,United States,98,65,08/18/2023,Platinum,karan.davis1879@example.com
+1587,Isha Davis,f,60,India ,41,23,06/30/2023,Platinum,nan
+1933,John Reddy, Male,61,United Kingdom,127,34,03/12/2022,Gold,john.reddy1933@example.com
+1657,Aditya Johnson,Female ,62,India,31,83,2024/06/06,Platinum,aditya.johnson1657@example.com
+1360,Ananya Brown,f,36,India,136,34,23 May 2023,Silver,ananya.brown1360@example.com
+1556,Emma Khan,F,26,UK,42,51,06/18/2023,Silver,emma.khan1556@example.com
+1860,Rohan Reddy,Female ,56,India ,109,70,2024/04/01,N/A,rohan.reddy1860@example.com
+1522,Neha Brown,m,55,USA,102,65,2022/03/21,Platinum,neha.brown1522@example.com
+1011,Emma Patel,female,31,USA,59,84,02/01/2023,Silver,emma.patel1011@example.com
+1948,  POOJA VERMA , Male,65,Australia,"$79,000",93,2023/02/14,Silver,pooja.verma1948@example.com
+1340,liam johnson,FEMALE,39,India,77,47,28-08-2023,Gold,liam.johnson1340@example.com
+1146,Amit Gupta,N/A,43,India,"$49,000",75,26-03-2024,Silver,amit.gupta1146@example.com
+1944,Aditya Sharma, Male,19,India,123,65,24-03-2023,Silver,aditya.sharma1944@example.com
+1270,Olivia Johnson,female,20,India,NA,52,"December 23, 2023",Gold,olivia.johnson1270@example.com
+1294,Vivaan Smith,M,18,India,26,73,06 Jan 2024,Gold,vivaan.smith1294@example.com
+1731,amit patel,Female ,58,AUS,129,83,11/21/2023,Gold,amit.patel1731@example.com
+1093,Emma Singh,FEMALE,,India,-,5,NA,Gold,emma.singh1093@example.com
+1982,Kavya Johnson,Female,50,india,134,79,12-08-2023,Platinum,kavya.johnson1982@example.com
+1104,Ananya Patel,nan,25,Canada,17,50,"April 08, 2022",Gold,ananya.patel1104@example.com
+1924,  JOHN VERMA ,male,40,india,99,97,"February 29, 2024",NA,john.verma1924@example.com
+1351,Aarav Davis,f,21,United Kingdom,91,23,08-12-2022,Platinum,N/A
+1525,Rohan Gupta,m,49,U.K.,115,61,25-10-2022,Gold,rohan.gupta1525@example.com
+1267,Aarav Gupta,MALE,20,India,58,54,24-11-2023,Platinum,aarav.gupta1267@example.com
+1181,Diya Reddy,Female,49,United Kingdom,96,85,2023/01/26,-,diya.reddy1181@example.com
+1355,Vivaan Sharma,female,29,Canada,75,78,09 Jan 2024,Platinum,vivaan.sharma1355@example.com
+1647,Karan Smith,MALE,35,India,nan,87,05/22/2022,Gold,karan.smith1647@example.com
+1325,Arjun Joshi,F,63,India,136,91,"August 01, 2024",Gold,arjun.joshi1325@example.com
+1767,Neha Sharma,Female,44,Australia,86,31,2023/10/28,Platinum,neha.sharma1767@example.com
+1814,Liam Khan,m,43,India,84,96,31 May 2023,Platinum,liam.khan1814@example.com
+1945,Karan Patel,M,37,Canada,19,26,04-03-2024,Platinum,karan.patel1945@example.com
+1196,Karan Smith,MALE,50,india,76,-,"January 26, 2023",Platinum,karan.smith1196@example.com
+1805,Emma Davis,Female,24,USA,101,31,17-03-2023,Platinum,emma.davis1805@example.com
+1388,Karan Brown,F,34,india,22,98,12/01/2023,Gold,N/A
+1200,Vivaan Sharma,NA,50,United Kingdom,44,95,06/19/2022,-,vivaan.sharma1200@example.com
+1288,Arjun Patel,female,30,India,"$115,000",86,"March 05, 2022",Silver,arjun.patel1288@example.com
+1842,  OLIVIA REDDY ,FEMALE,23,United States,30,99,10-05-2024,Silver,olivia.reddy1842@example.com
+1756,Ananya Reddy,M,34,usa,90,40,04 Jul 2024,Platinum,ananya.reddy1756@example.com
+1723,Rahul Khan,f,51,United Kingdom,133,68,"June 28, 2022",Platinum,rahul.khan1723@example.com
+1092,Kavya Verma,female,41,usa,20,38,02 Sep 2024,Gold,kavya.verma1092@example.com
+1191,Ananya Davis,FEMALE,39,India,68,73,20-06-2024,Gold,ananya.davis1191@example.com
+1145,Arjun Gupta,f,35,India,31,64,11-03-2022,Silver,arjun.gupta1145@example.com
+1768,Isha Singh,Male,42,India,16,33,11 Jul 2023,Gold,isha.singh1768@example.com
+1588,Sneha Sharma,m,22,US,53,98,"May 07, 2023",Silver,sneha.sharma1588@example.com
+1264,  ISHA BROWN ,nan,60,Australia,109,50,20-06-2024,Platinum,isha.brown1264@example.com
+1640,Sneha Davis,Female ,32,United Kingdom,129,92,"November 08, 2022",Platinum,sneha.davis1640@example.com
+1611,Karan Joshi,Female,58,IND,26,28,02 Dec 2022,Silver,karan.joshi1611@example.com
+1582,Aditya Patel,Female ,29,India,136,83,12/19/2022,Silver,aditya.patel1582@example.com
+1851,Vivaan Sharma,f,22,India,131,17,2022/12/19,Silver,vivaan.sharma1851@example.com
+1478,Liam Johnson,male,38,Australia,61,70,"December 22, 2022",Platinum,liam.johnson1478@example.com
+1519,  EMMA JOSHI ,Male,43,India,103,57,2022/07/14,Silver,emma.joshi1519@example.com
+1743,Neha Singh,F,41,IND,68,89,12 Jun 2023,Platinum,neha.singh1743@example.com
+1803,Pooja Singh,F,41,India,42,44,12-06-2023,Platinum,nan
+1244,Rahul Khan,F,43,India ,19,96,"November 29, 2022",Silver,rahul.khan1244@example.com
+1087,Aarav Verma,Male,59,United Kingdom,48,83,"March 21, 2023",Gold,aarav.verma1087@example.com
+1734,Pooja Davis,female,63,india,47,41,26-11-2023,Gold,pooja.davis1734@example.com
+1394,Amit Patel,Female,56,india,23,82,10-07-2023,Silver,amit.patel1394@example.com
+1102,Neha Joshi,male,42,IND,138,54,06/05/2024,Platinum,neha.joshi1102@example.com
+1228,Priya Patel,Female ,nan,India ,91,77,19-10-2023,Platinum,priya.patel1228@example.com
+1040,  ISHA SMITH ,Female ,61,INDIA,61,nan,23 Aug 2022,Platinum,isha.smith1040@example.com
+1377,Pooja Johnson,Female ,68,USA,54,17,2022/05/25,Gold,pooja.johnson1377@example.com
+1176,Aarav Joshi, Male,35,United Kingdom,58,17,30-03-2023,Gold,aarav.joshi1176@example.com
+1017,Karan Singh,F,37,usa,48,6,28-11-2022,Gold,karan.singh1017@example.com
+1719,Olivia Singh, Male,39,United States,65,1,24-06-2022,Gold,olivia.singh1719@example.com
+1615,  ARJUN BROWN ,Female ,21,Canada,"$85,000",57,"July 25, 2022",Platinum,arjun.brown1615@example.com
+1693,Karan Singh,F,52,India ,138,88,2024/04/08,Gold,karan.singh1693@example.com
+1462,Pooja Gupta, Male,,U.S.A,57,1,16-03-2023,Platinum,pooja.gupta1462@example.com
+1891,Pooja Smith,M,27,IND,119,74,"May 29, 2022",Silver,pooja.smith1891@example.com
+1822,Priya Khan,Female ,57,India ,100,70,10/21/2023,Gold,priya.khan1822@example.com
+1178,Ananya Verma,M,27,India,104,45,07/01/2023,Platinum,ananya.verma1178@example.com
+1137,Ananya Sharma,female,55,India,136,46,"May 23, 2022",Gold,ananya.sharma1137@example.com
+1081,John Brown,Female ,65,IND,127,32,06/16/2024,Gold,john.brown1081@example.com
+1127,Ananya Sharma,male,62,USA,NA,25,14-06-2022,Platinum,ananya.sharma1127@example.com
+1119,  KAVYA PATEL , Male,55,India,40,87,2023/05/20,Gold,kavya.patel1119@example.com
+1444,Sneha Joshi, Male,40,India,71,80,2024/03/22,Gold,sneha.joshi1444@example.com
+1549,Sneha Davis,F,43,India,80,22,"July 23, 2023",Gold,sneha.davis1549@example.com
+1892,Neha Sharma,f,30,United Kingdom,"$86,000",42,03 Dec 2022,Platinum,neha.sharma1892@example.com
+1430,  KAVYA GUPTA ,FEMALE,58,India,"$130,000",86,05/27/2022,Platinum,kavya.gupta1430@example.com
+1679,Neha Sharma,Female,999,canada,96,61,21-06-2024,Gold,neha.sharma1679@example.com
+1096,Isha Gupta,m,,INDIA,83,18,"October 05, 2023",Platinum,isha.gupta1096@example.com
+1575,Rahul Brown, Male,25,NA,"$103,000",71,"May 17, 2022",Gold,rahul.brown1575@example.com
+1193,Karan Gupta,FEMALE,26,Canada,"$107,000",50,"September 23, 2022",Gold,karan.gupta1193@example.com
+1867,Priya Davis,Female ,N/A,australia,73,72,03/25/2023,Platinum,priya.davis1867@example.com
+1503,Amit Gupta,N/A,29,India ,139,4,"May 27, 2023",Platinum,amit.gupta1503@example.com
+1109,Priya Sharma,M,66,australia,79,33,31-08-2023,Silver,priya.sharma1109@example.com
+1670,diya khan,M,55,Canada,68,68,2023/01/02,Silver,diya.khan1670@example.com
+1590,Vivaan Gupta,F,,India,52,84,02 May 2023,Gold,vivaan.gupta1590@example.com
+1551,Liam Johnson,Female,32 yrs,India,"$20,000",60,"July 10, 2023",Gold,liam.johnson1551@example.com
+1205,Aarav Verma,MALE,51,INDIA,52,52,N/A,Silver,aarav.verma1205@example.com
+1669,liam davis,female,45,India,N/A,76,27-03-2023,Silver,liam.davis1669@example.com
+1212,Sneha Reddy,F,58,Canada,103,15,2023/11/08,Silver,sneha.reddy1212@example.com
+1358,Diya Patel,F,24,India ,47,74,2022/01/05,Silver,diya.patel1358@example.com
+1125,Amit Davis,Female,61,India,113,12,2022/05/19,Silver,amit.davis1125@example.com
+1524,Amit Sharma,f,25,United Kingdom,138,91,"November 28, 2023",Silver,amit.sharma1524@example.com
+1593,Priya Smith, Male,37,Australia,24,53,01/06/2023,Gold,priya.smith1593@example.com
+1042,Amit Khan,F,62,USA,,17,01/29/2023,Gold,amit.khan1042@example.com
+1313,Aditya Singh,NA,58,USA,N/A,21,16 Feb 2022,Gold,aditya.singh1313@example.com
+1880,Olivia Singh,Female ,,USA,"$109,000",2,08/20/2023,Silver,olivia.singh1880@example.com
+1006,Liam Khan,Female ,65,N/A,134,95,09/02/2022,Silver,liam.khan1006@example.com
+1065,  POOJA BROWN ,m,57 yrs,India,109,51,01/08/2023,Silver,pooja.brown1065@example.com
+1047,Rahul Khan,Male,30,India,71,77,04/23/2022,Gold,rahul.khan1047@example.com
+1847,Liam Sharma,male,38,India,119,12,20 Apr 2022,Silver,liam.sharma1847@example.com
+1046,Priya Sharma,female,25,INDIA,16,37,04/20/2023,Silver,priya.sharma1046@example.com
+1416,liam reddy,f,58,United Kingdom,70,23,"March 04, 2022",Platinum,liam.reddy1416@example.com
+1848,Neha Smith,M,46,usa,27,67,07 Feb 2023,Platinum,neha.smith1848@example.com
+1423,Sneha Gupta,Female ,48,India ,110,8,"June 24, 2022",Silver,sneha.gupta1423@example.com
+1004,Ananya Johnson,M,64,India,70,68,18-08-2023,Gold,ananya.johnson1004@example.com
+1710,Olivia Sharma,Male,29,India,68,76,11 May 2023,Gold,olivia.sharma1710@example.com
+1645,Neha Verma,FEMALE,24,India,18,61,"March 08, 2024",Silver,NA
+1527,Sneha Joshi,female,34,India,17,59,2022/01/15,Silver,sneha.joshi1527@example.com
+1774,arjun khan,Female ,38,Canada,138,3,03 Jul 2023,Platinum,arjun.khan1774@example.com
+1638,  KARAN SINGH ,male,50,AUS,77,44,2022/03/27,Platinum,karan.singh1638@example.com
+1322,Pooja Khan,MALE,32,INDIA,71,84,"September 09, 2024",Silver,pooja.khan1322@example.com
+1678,  NEHA SMITH ,m,39,India,85,37,20 Oct 2022,Platinum,neha.smith1678@example.com
+1850,Amit Joshi,Female,26,United Kingdom,127,6,04 Jun 2022,Silver,amit.joshi1850@example.com
+1544,Olivia Smith,Male,47 yrs,INDIA,91,80,2023/08/18,Platinum,olivia.smith1544@example.com
+1467,Aditya Singh,MALE,NA,INDIA,-,4,02 Jan 2023,Gold,aditya.singh1467@example.com
+1248,Karan Sharma,nan,42,India,39,93,"March 31, 2023",Platinum,karan.sharma1248@example.com
+1794,sneha sharma,Female ,32,USA,47,NA,2022/03/16,Silver,sneha.sharma1794@example.com
+1911,Amit Patel,Female,21,India,133,20,27 Sep 2023,Silver,amit.patel1911@example.com
+1401,Neha Gupta,FEMALE,62,India ,62,85,2023/06/22,Platinum,neha.gupta1401@example.com
+1348,arjun gupta,F,54,IND,33,47,11 Sep 2024,Gold,arjun.gupta1348@example.com
+1359,Diya Joshi,male,23,US,98,7,07-02-2022,Platinum,diya.joshi1359@example.com
+1624,Neha Patel, Male,18,india,24,87,25 Jul 2024,Silver,neha.patel1624@example.com
+1903,Diya Brown,Male,55,Canada,92,,2024/03/23,Gold,diya.brown1903@example.com
+1079,Ananya Johnson,Female,NA,usa,45,80,2023/07/31,Silver,ananya.johnson1079@example.com
+1110,  ADITYA DAVIS ,Female ,20,India ,55,29,"September 07, 2023",Silver,aditya.davis1110@example.com
+1586,Ananya Joshi,Female ,34,australia,91,74,03-08-2023,Silver,ananya.joshi1586@example.com
+1112,Aditya Sharma,FEMALE,30,India,74,69,,Platinum,aditya.sharma1112@example.com
+1411,Kavya Joshi,Male,21,Canada,30,3,"April 28, 2024",Silver,kavya.joshi1411@example.com
+1769,Liam Johnson,MALE,21,IND,29,50,06/02/2023,Silver,liam.johnson1769@example.com
+1447,Vivaan Gupta, Male,66,Australia,53,67,16-10-2022,Silver,vivaan.gupta1447@example.com
+1103,  JOHN JOSHI ,Female ,65,United Kingdom,38,25,"May 03, 2023",Gold,john.joshi1103@example.com
+1868,Amit Joshi,Female ,57,India,55,88,05 Sep 2022,Silver,amit.joshi1868@example.com
+1830,John Patel,m,69,India,75,46,"October 27, 2022",Gold,john.patel1830@example.com
+1973,Aarav Reddy,Male,NA,United Kingdom,119,50,07-08-2022,Gold,aarav.reddy1973@example.com
+1621,Vivaan Brown,M,31 yrs,India,92,3,2022/04/27,Platinum,vivaan.brown1621@example.com
+1567,John Brown,male,68,IND,103,22,"April 13, 2022",Gold,john.brown1567@example.com
+1438,karan sharma,f,999,US,133,2,2022/10/08,Platinum,karan.sharma1438@example.com
+1889,Rahul Singh,MALE,21,CAN,57,66,2022/04/12,Platinum,rahul.singh1889@example.com
+1896,Rohan Patel,F,62,India,65,80,"January 27, 2024",Silver,rohan.patel1896@example.com
+1616,Neha Brown,female,26,India,68,73,"January 26, 2022",Gold,neha.brown1616@example.com
+1804,Diya Khan,F,31,USA,114,93,14-04-2024,Platinum,diya.khan1804@example.com
+1770,Arjun Verma,Male,28,Canada,"$20,000",55,22 Jul 2022,Platinum,arjun.verma1770@example.com
+1956,emma sharma,Female,38,Australia,39,71,06/28/2024,Silver,emma.sharma1956@example.com
+1215,Priya Johnson,FEMALE,21,India,100,80,12/12/2023,Silver,priya.johnson1215@example.com
+1138,Emma Sharma,MALE,37,India ,47,65,02 Jan 2024,Platinum,
+1599,Priya Joshi,female,61,Canada,134,-,"May 13, 2022",Silver,priya.joshi1599@example.com
+1713,aarav sharma,,63,Australia,"$125,000",46,07/19/2023,Gold,aarav.sharma1713@example.com
+1929,Aditya Patel,MALE,27,India,37,12,"January 01, 2024",Platinum,aditya.patel1929@example.com
+1428,Isha Patel,FEMALE,64,India,75,14,"August 14, 2023",Platinum,isha.patel1428@example.com
+1530,Olivia Patel,F,65,INDIA,85,8,05 Dec 2022,Silver,olivia.patel1530@example.com
+1523,Kavya Johnson, Male,27 yrs,Canada,82,75,2022/06/08,Gold,kavya.johnson1523@example.com
+1135,Priya Verma,f,49,Australia,138,72,10/14/2023,Silver,priya.verma1135@example.com
+1382,Ananya Khan,Female ,32,India,29,NA,07/15/2022,Silver,ananya.khan1382@example.com
+1800,Sneha Reddy,MALE,45,USA,nan,42,"October 10, 2023",Silver,nan
+1979,Emma Reddy, Male,20 yrs,U.K.,130,21,09/10/2023,Gold,emma.reddy1979@example.com
+1564,Arjun Khan,MALE,65,Australia,38,11,03-02-2022,Platinum,arjun.khan1564@example.com
+1147,Pooja Davis,m,45,United Kingdom,66,48,24 Jun 2023,Platinum,pooja.davis1147@example.com
+1470,Isha Sharma,F,21,india,108,27,"June 14, 2022",Silver,isha.sharma1470@example.com
+1558,Rohan Davis,f,58,india,122,26,"November 20, 2022",Platinum,rohan.davis1558@example.com
+1238,Aarav Verma,m,999,India,28,82,nan,Silver,aarav.verma1238@example.com
+1799,Diya Gupta, Male,42,USA,63,56,2023/04/24,Gold,diya.gupta1799@example.com
+1607,Aditya Joshi,M,25,AUS,45,45,20 May 2024,Gold,aditya.joshi1607@example.com
+1819,Amit Davis,f,25,india,81,39,2023/12/25,Platinum,amit.davis1819@example.com
+1614,  ANANYA PATEL ,M,54,India,80,33,03-03-2022,Gold,ananya.patel1614@example.com
+1706,amit reddy,Female ,62,australia,N/A,81,2022/02/08,Gold,amit.reddy1706@example.com
+1983,Isha Singh,FEMALE,20,Canada,38,92,19 Sep 2024,Gold,nan
+1106,Rahul Sharma,Female ,27,United Kingdom,71,64,"October 11, 2023",Gold,rahul.sharma1106@example.com
+1164,Priya Brown,male,45,India,40,83,"April 24, 2022",Platinum,priya.brown1164@example.com
+1574,Kavya Gupta,M,60,CAN,126,68,09/21/2023,Platinum,kavya.gupta1574@example.com
+1408,Pooja Joshi, Male,63,India,38,81,"October 12, 2023",Platinum,pooja.joshi1408@example.com
+1128,Arjun Davis,female,51,US,26,52,01 Jun 2024,Silver,arjun.davis1128@example.com
+1540,Kavya Joshi,Male,50,India,123,99,05/21/2022,Gold,kavya.joshi1540@example.com
+1773,John Patel, Male,36,USA,37,41,23-08-2024,Gold,john.patel1773@example.com
+1722,Liam Smith,f,56 yrs,IND,118,42,15 Nov 2022,Gold,liam.smith1722@example.com
+1543,Arjun Patel,male,22,India ,130,30,11/09/2022,Gold,arjun.patel1543@example.com
+1390,Amit Khan,MALE,65,INDIA,89,87,10 Oct 2023,Platinum,amit.khan1390@example.com
+1095,kavya smith,Female ,35,USA,134,44,2022/11/11,Platinum,kavya.smith1095@example.com
+1972,Karan Davis,M,65,australia,62,24,20-01-2024,Silver,karan.davis1972@example.com
+1652,Neha Verma,FEMALE,18,IND,138,74,NA,Gold,neha.verma1652@example.com
+1032,Aditya Patel,M,26,United Kingdom,900,83,"December 10, 2023",Platinum,aditya.patel1032@example.com
+1636,Emma Reddy,female,45,India,110,60,12 Apr 2022,Silver,emma.reddy1636@example.com
+1580,  KAVYA SMITH ,M,49,nan,51,39,10-03-2023,Platinum,kavya.smith1580@example.com
+1378,Neha Verma,Female,57,canada,47,26,24-05-2022,Gold,neha.verma1378@example.com
+1923,emma verma,M,60,India,84,65,"April 17, 2023",Gold,emma.verma1923@example.com
+1674,Neha Patel, Male,57,India,123,nan,09-06-2023,Platinum,neha.patel1674@example.com
+1113,Rahul Verma,FEMALE,28,United States,33,99,04/07/2023,Platinum,rahul.verma1113@example.com
+1974,Aditya Reddy,MALE,35,India,111,7,08-11-2023,Silver,aditya.reddy1974@example.com
+1133,Pooja Singh,MALE,-5,India ,106,48,2024/07/02,Platinum,pooja.singh1133@example.com
+1153,Emma Sharma,-,40,India,128,26,"October 20, 2023",Silver,emma.sharma1153@example.com
+1618,  SNEHA SHARMA , Male,44,USA,89,19,"August 23, 2023",Platinum,sneha.sharma1618@example.com
+1779,Olivia Verma,m,34,India,28,71,23 May 2022,Gold,olivia.verma1779@example.com
+1899,Ananya Smith,M,56,India,109,65,07/27/2024,Platinum,-
+1515,  ADITYA REDDY ,f,30,Canada,"$128,000",51,03/20/2024,Silver,aditya.reddy1515@example.com
+1448,Kavya Verma,F,67,US,NA,41,2023/11/27,Gold,kavya.verma1448@example.com
+1262,Pooja Johnson,male,250,INDIA,40,9,03/03/2023,Silver,pooja.johnson1262@example.com
+1295,priya verma,f,67,IND,130,92,09 Mar 2022,Silver,priya.verma1295@example.com
+1210,  DIYA KHAN ,Female ,68,India,90,4,03 Oct 2023,Platinum,diya.khan1210@example.com
+1666,Arjun Joshi,FEMALE,-5,Canada,118,46,2022/01/27,Gold,arjun.joshi1666@example.com
+1479,Rohan Khan,F,29,India,123,10,19 Dec 2023,Platinum,rohan.khan1479@example.com
+1410,Kavya Johnson,male,32,United Kingdom,55,71,07/17/2024,Silver,kavya.johnson1410@example.com
+1688,Aditya Smith,FEMALE,39,USA,51,25,14-04-2022,Gold,
+1160,  ADITYA BROWN ,female,35,UK,18,92,2022/09/25,Silver,aditya.brown1160@example.com
+1489,  SNEHA DAVIS ,f,23,Canada,98,86,13-05-2022,Silver,sneha.davis1489@example.com
+1644,arjun smith, Male,48 yrs,India,23,68,11 Mar 2023,Gold,arjun.smith1644@example.com
+1098,Pooja Patel,Female,57,Canada,33,32,07 Jul 2024,Silver,nan
+1094,Diya Johnson,M,38,India,"$70,000",97,2023/04/06,Gold,diya.johnson1094@example.com
+1334,rahul johnson,F,59,Australia,126,89,2022/04/07,Silver,rahul.johnson1334@example.com
+1741,aditya khan,Female,40,India,48,75,03-01-2022,Silver,aditya.khan1741@example.com
+1280,Sneha Patel,m,63,USA,120,20,12 Jan 2023,Gold,sneha.patel1280@example.com
+1466,Rohan Gupta,F,23,United States,26,55,"June 03, 2023",Gold,rohan.gupta1466@example.com
+1187,John Sharma,male,25 yrs,India,48,86,01/26/2023,Gold,john.sharma1187@example.com
+1717,Amit Verma,Female ,51,India,126,20,"July 19, 2023",nan,amit.verma1717@example.com
+1456,emma khan,female,21,India,23,50,2022/07/14,Silver,emma.khan1456@example.com
+1450,kavya verma,m,23,India,127,17,2022/05/20,Platinum,kavya.verma1450@example.com
+1553,Amit Smith,FEMALE,45,india,27,65,29 Jun 2022,Gold,amit.smith1553@example.com
+1225,Isha Davis,F,39,India,112,53,11-01-2023,Gold,isha.davis1225@example.com
+1015,Aarav Singh,Female,45,India,50,66,19-06-2023,Gold,aarav.singh1015@example.com
+1171,Rahul Patel,male,50,IND,61,60,N/A,Platinum,rahul.patel1171@example.com
+1559,  PRIYA BROWN ,Female ,69,USA,108,53,12-08-2024,Silver,priya.brown1559@example.com
+1572,Diya Khan,m,36,usa,26,69,01-10-2023,Platinum,diya.khan1572@example.com
+1116,kavya patel,female,43,India,74,26,01-06-2022,Platinum,kavya.patel1116@example.com
+1538,Sneha Smith, Male,23,United Kingdom,105,84,09-08-2024,Gold,sneha.smith1538@example.com
+1683,Rohan Johnson,f,19,United Kingdom,102,38,01/12/2024,Platinum,
+1499,Aarav Johnson,FEMALE,42,IND,"$45,000",99,2022/10/29,Gold,aarav.johnson1499@example.com
+1020,Arjun Verma,M,24,India,100,64,21 Jan 2024,Silver,N/A
+1108,priya brown,Female ,65,India,120,95,02/22/2024,Gold,priya.brown1108@example.com
+1140,isha khan,Male,46,USA,78,99,03/25/2023,Silver,isha.khan1140@example.com
+1585,ananya johnson,MALE,51,US,"$88,000",46,"December 30, 2023",Silver,ananya.johnson1585@example.com
+1237,Emma Reddy,f,18,India,133,56,"March 22, 2024",Platinum,emma.reddy1237@example.com
+1480,Ananya Smith,Male,39,INDIA,82,57,11/19/2022,Gold,ananya.smith1480@example.com
+1643,Diya Patel,f,41,INDIA,"$134,000",67,2024/08/30,Gold,diya.patel1643@example.com
+1356,Priya Patel,F,43,India,117,81,31 Dec 2022,Gold,priya.patel1356@example.com
+1878,Arjun Gupta,Female ,NA,India,69,25,"January 08, 2022",Gold,arjun.gupta1878@example.com
+1371,Liam Davis,MALE,63,,84,78,2024/09/17,Platinum,liam.davis1371@example.com
+1387,  JOHN JOHNSON ,m,47,UK,47,24,05/02/2023,Platinum,john.johnson1387@example.com
+1234,Aditya Gupta,Female,56 yrs,N/A,48,20,"June 09, 2022",Gold,aditya.gupta1234@example.com
+1230,Sneha Patel,M,N/A,India,16,27,28 Mar 2023,Gold,sneha.patel1230@example.com
+1826,Rahul Patel,M,64,India,67,53,27-05-2023,Platinum,rahul.patel1826@example.com
+1429,  ROHAN DAVIS ,male,31,United Kingdom,"$111,000",3,05-11-2023,Platinum,rohan.davis1429@example.com
+1648,Ananya Joshi,Female ,52,United Kingdom,25,95,12 Mar 2024,Silver,ananya.joshi1648@example.com
+1651,  ARJUN JOHNSON , Male,250,IND,64,92,20 Jul 2022,Gold,arjun.johnson1651@example.com
+1320,amit khan,Female,38,Canada,"$20,000",23,09-11-2022,Silver,amit.khan1320@example.com
+1446,Rahul Singh,Female ,19,USA,67,36,30 Jan 2024,Platinum,rahul.singh1446@example.com
+1629,Vivaan Gupta,Female,38,India ,110,44,13 Mar 2023,Platinum,NA
+1473,sneha sharma, Male,41,india,76,80,03/25/2023,Silver,sneha.sharma1473@example.com
+1703,pooja smith,Male,53,India,"$83,000",28,2023/06/10,Gold,pooja.smith1703@example.com
+1832,Diya Patel,male,67,Australia,28,16,"August 21, 2022",Silver,diya.patel1832@example.com
+1709,John Patel,Male,30,canada,110,54,20-07-2022,Gold,john.patel1709@example.com
+1060,Diya Smith,FEMALE,34,uk,900,63,2023/01/13,Gold,diya.smith1060@example.com
+1704,Ananya Davis,NA,28,USA,121,43,27-04-2022,Silver,ananya.davis1704@example.com
+1417,Kavya Smith,Female ,51,USA,73,35,"July 31, 2022",Platinum,kavya.smith1417@example.com
+1955,Kavya Brown,FEMALE,68,Australia,61,68,06 Mar 2023,Gold,kavya.brown1955@example.com
+1935,Aditya Reddy,M,25,United Kingdom,62,83,25 Jan 2023,Gold,aditya.reddy1935@example.com
+1117,Emma Singh, Male,69,INDIA,17,26,2024/04/23,Gold,emma.singh1117@example.com
+1069,Karan Smith,Male,35,India,107,4,"May 30, 2022",Gold,karan.smith1069@example.com
+1457,Olivia Brown,M,69,India,88,16,"October 23, 2022",Gold,olivia.brown1457@example.com
+1845,kavya joshi,male,56,India,108,87,"October 01, 2022",Silver,kavya.joshi1845@example.com
+1402,Rahul Gupta,f,30,India,29,69,01 Feb 2024,Platinum,rahul.gupta1402@example.com
+1432,olivia gupta,Female ,27,United States,25,23,"January 18, 2024",Platinum,olivia.gupta1432@example.com
+1372,Priya Verma,F,35,,36,74,"March 22, 2022",Silver,priya.verma1372@example.com
+1400,kavya patel, Male,33 yrs,India,97,87,"July 20, 2024",Gold,kavya.patel1400@example.com
+1637,John Smith,m,26,India,118,-,04/07/2022,Silver,john.smith1637@example.com
+1926,Isha Gupta,F,N/A,India,26,nan,07 Jan 2022,Platinum,isha.gupta1926@example.com
+1718,Aditya Reddy, Male,37,USA,138,75,09-11-2023,Platinum,aditya.reddy1718@example.com
+1555,Rahul Smith,Female,41,IND,103,55,21 Feb 2023,Gold,rahul.smith1555@example.com
+1038,  KARAN DAVIS ,Female,18,India,91,55,11/23/2022,Gold,karan.davis1038@example.com
+1753,liam smith,m,50,Canada,115,12,"September 04, 2023",Silver,liam.smith1753@example.com
+1424,Priya Verma,Female ,53,India,1200,25,03 Dec 2023,Platinum,priya.verma1424@example.com
+1107,Liam Smith,F,30,India,27,76,26 Jan 2022,Silver,liam.smith1107@example.com
+1722,Liam Smith,f,56 yrs,IND,118,42,15 Nov 2022,Gold,liam.smith1722@example.com
+1352,Emma Sharma,male,38,canada,85,50,2022/02/10,Platinum,emma.sharma1352@example.com
+1357,Aarav Brown,MALE,35,USA,135,69,2023/11/29,Silver,N/A
+1324,Aarav Brown,FEMALE,64 yrs,United Kingdom,"$48,000",40,"August 22, 2024",Platinum,aarav.brown1324@example.com
+1630,Amit Sharma, Male,24,India,59,3,19 Oct 2022,Gold,amit.sharma1630@example.com
+1252,Pooja Verma,MALE,39,INDIA,63,42,2022/07/13,Gold,pooja.verma1252@example.com
+1711,John Gupta,f,35,U.K.,50,28,10/27/2022,Silver,john.gupta1711@example.com
+1761,Olivia Brown, Male,38,India,135,13,02/03/2022,Gold,olivia.brown1761@example.com
+1730,Rohan Khan,female,23,India,98,42,2022/11/11,Platinum,rohan.khan1730@example.com
+1391,Liam Gupta,FEMALE,33,Australia,37,18,30 Jan 2024,Platinum,liam.gupta1391@example.com
+1056,Karan Davis, Male,69,U.S.A,62,90,05/09/2024,Silver,karan.davis1056@example.com
+1216,Ananya Reddy,m,23,usa,139,24,"October 09, 2023",Silver,ananya.reddy1216@example.com
+1339,Arjun Brown,MALE,58,CAN,107,39,2024/03/13,-,arjun.brown1339@example.com
+1870,Olivia Singh,nan,58,Canada,102,67,2022/03/17,Gold,olivia.singh1870@example.com
+1534,Aditya Patel, Male,27,nan,108,45,"July 08, 2022",Gold,aditya.patel1534@example.com
+1057,Liam Khan,F,41,australia,120,94,"January 05, 2022",Gold,liam.khan1057@example.com
+1632,Diya Verma,M,64,canada,50,56,03/05/2022,Gold,diya.verma1632@example.com
+1440,sneha davis,M,67,Australia,54,56,2022/11/27,Gold,sneha.davis1440@example.com
+1170,Karan Patel,MALE,65 yrs,India,"$99,000",1,"January 31, 2024",Platinum,karan.patel1170@example.com
+1292,Isha Davis,Male,62,USA,131,88,"October 02, 2023",Platinum,isha.davis1292@example.com
+1182,Aditya Patel,M,66,India,60,76,24 May 2024,Platinum,aditya.patel1182@example.com
+1054,Priya Davis,Male,67,india,116,91,24-09-2022,Silver,priya.davis1054@example.com
+1915,Liam Joshi,female,35,India,112,52,18 Jul 2022,Silver,liam.joshi1915@example.com
+1950,Sneha Verma,m,34,AUS,61,51,07 Jul 2023,Silver,sneha.verma1950@example.com
+1347,Rahul Reddy,Female ,62,-,21,50,14-07-2023,Silver,rahul.reddy1347@example.com
+1811,Aarav Joshi, Male,30,India,40,67,03/27/2024,Gold,aarav.joshi1811@example.com
+1152,Liam Davis,M,44,canada,81,62,25 Jun 2024,Gold,liam.davis1152@example.com
+1795,Priya Khan,M,42,Australia,-,-,31 Dec 2023,Silver,priya.khan1795@example.com
+1476,Amit Verma,f,nan,USA,55,53,"October 12, 2022",Platinum,N/A
+1231,  PRIYA SHARMA ,m,60,India,24,14,"April 21, 2023",Gold,priya.sharma1231@example.com
+1633,Sneha Reddy,MALE,22,USA,49,52,"July 12, 2022",Platinum,sneha.reddy1633@example.com
+1846,Sneha Gupta,M,50,usa,110,16,22-10-2023,Gold,sneha.gupta1846@example.com
+1613,Arjun Joshi,Female ,52,uk,113,64,11-07-2024,Gold,
+1752,Neha Verma,male,64,India,33,22,03/01/2023,Gold,neha.verma1752@example.com
+1757,Emma Reddy,female,36,India,86,33,06/11/2023,Silver,emma.reddy1757@example.com
+1942,Kavya Joshi,m,31,india,70,47,"March 16, 2023",Platinum,kavya.joshi1942@example.com
+1909,Priya Joshi,M,NA,Canada,114,79,08 Jun 2022,Silver,priya.joshi1909@example.com
+1189,Ananya Singh,-,47,India ,20,82,"May 10, 2022",Silver,ananya.singh1189@example.com
+1389,Emma Joshi,Female ,64,Australia,57,50,08/05/2022,Silver,emma.joshi1389@example.com
+1981,Amit Davis,Female,52,Canada,127,60,,Platinum,amit.davis1981@example.com
+1858,  VIVAAN JOSHI ,M,48,INDIA,93,37,13 Jul 2024,Silver,vivaan.joshi1858@example.com
+1750,Vivaan Gupta,m,55,IND,60,12,23 May 2023,Platinum,vivaan.gupta1750@example.com
+1186,Sneha Brown,M,33,Canada,86,65,30 Apr 2024,Platinum,sneha.brown1186@example.com
+1550,  SNEHA BROWN ,Female,18,IND,123,75,2023/12/06,Platinum,sneha.brown1550@example.com
+1044,  EMMA PATEL , Male,37,USA,28,56,"January 13, 2024",Platinum,emma.patel1044@example.com
+1957,John Brown,Male,45,USA,35,22,23 Jun 2022,Platinum,john.brown1957@example.com
+1654,Aarav Brown,NA,48,India,41,47,11-02-2023,Silver,aarav.brown1654@example.com
+1887,  ADITYA GUPTA ,m,51,INDIA,101,99,05/31/2024,Silver,aditya.gupta1887@example.com
+1143,Vivaan Singh, Male,66,CAN,35,66,16 Jun 2023,Platinum,N/A
+1120,Kavya Khan, Male,43,Canada,21,4,27 Sep 2022,Gold,kavya.khan1120@example.com
+1620,Aarav Brown,m,69,India ,127,17,03/13/2022,Platinum,aarav.brown1620@example.com
+1866,Isha Sharma,FEMALE,39,Canada,88,NA,11 Sep 2024,Gold,isha.sharma1866@example.com
+1353,Neha Patel,MALE,43,IND,83,13,"May 08, 2022",Gold,neha.patel1353@example.com
+1318,Pooja Khan,FEMALE,48,India,66,11,05-07-2024,Platinum,pooja.khan1318@example.com
+1323,Liam Davis,f,46,india,72,69,05/01/2022,Platinum,liam.davis1323@example.com
+1449,Aditya Khan,FEMALE,250,USA,83,43,07/08/2022,Platinum,aditya.khan1449@example.com
+1855,Olivia Smith, Male,23,Canada,21,41,22 May 2024,Platinum,olivia.smith1855@example.com
+1547,Rahul Smith,male,53,India,88,16,"November 22, 2023",Gold,rahul.smith1547@example.com
+1922,  KAVYA REDDY ,f,45,India,124,79,"March 28, 2023",Silver,kavya.reddy1922@example.com
+1102,Neha Joshi,male,42,IND,138,54,06/05/2024,Platinum,neha.joshi1102@example.com
+1330,  PRIYA JOSHI ,female,35,IND,124,49,2023/08/24,-,priya.joshi1330@example.com
+1001,Ananya Sharma,m,60,India,54,20,09/12/2023,Platinum,ananya.sharma1001@example.com
+1151,Rohan Sharma,female,37,India,56,16,2022/01/12,Gold,rohan.sharma1151@example.com
+1655,Emma Reddy,f,250,AUS,30,25,2022/04/03,Silver,emma.reddy1655@example.com
+1068,Amit Smith,m,51,USA,-,2,19 Aug 2022,Silver,amit.smith1068@example.com
+1786,Olivia Joshi,FEMALE,30,Canada,1200,62,2024/09/01,Gold,olivia.joshi1786@example.com
+1507,Kavya Reddy,female,N/A,UK,51,11,06 Aug 2024,Silver,kavya.reddy1507@example.com
+1597,Olivia Khan,f,52,india,127,53,11 May 2024,Gold,olivia.khan1597@example.com
+1488,Amit Davis,Female ,18,India,N/A,76,"October 27, 2022",Gold,amit.davis1488@example.com
+1884,Sneha Johnson,MALE,62,United Kingdom,35,23,07/07/2022,Silver,sneha.johnson1884@example.com
+1328,Pooja Smith,MALE,22,U.S.A,68,25,2023/12/16,Platinum,pooja.smith1328@example.com
+1807,Emma Johnson,FEMALE,18,India,73,43,"May 13, 2023",Silver,emma.johnson1807@example.com
+1910,Olivia Gupta,m,66,Canada,93,52,17 Sep 2024,N/A,olivia.gupta1910@example.com
+1579,  RAHUL JOHNSON ,F,23,Australia,49,45,"May 13, 2022",Gold,rahul.johnson1579@example.com
+1810,Vivaan Khan,Female ,67,India,115,38,27-05-2024,Gold,vivaan.khan1810@example.com
+1601,Priya Joshi,F,33,AUS,138,34,05/16/2022,Silver,priya.joshi1601@example.com
+1535,Ananya Joshi,-,60,India,18,9,"September 05, 2024",Silver,ananya.joshi1535@example.com
+1716,Ananya Joshi,female,63,United Kingdom,77,43,2023/04/26,Gold,ananya.joshi1716@example.com
+1601,Priya Joshi,F,33,AUS,138,34,05/16/2022,Silver,priya.joshi1601@example.com
+1180,John Gupta,F,0,India,73,40,08-07-2024,Silver,john.gupta1180@example.com
+1653,  PRIYA JOSHI ,Male,20,IND,56,6,2024/07/20,Silver,priya.joshi1653@example.com
+1886,Olivia Davis,female,27,IND,40,81,2022/02/10,Silver,olivia.davis1886@example.com
+1132,Amit Singh,FEMALE,52,USA,131,40,"March 23, 2023",Platinum,amit.singh1132@example.com
+1852,Neha Gupta,F,31,Australia,105,59,"June 13, 2023",Gold,neha.gupta1852@example.com
+1297,Amit Johnson,Female ,31,India,70,1,28-05-2022,Silver,amit.johnson1297@example.com
+1284,Olivia Verma,Male,59,USA,69,76,"June 23, 2022",Silver,olivia.verma1284@example.com
+1911,Amit Patel,Female,21,India,133,20,27 Sep 2023,Silver,amit.patel1911@example.com
+1418,John Reddy,male,40,United States,34,17,04/20/2022,Gold,john.reddy1418@example.com
+1953,Olivia Joshi,Female ,21,United Kingdom,112,50,"March 17, 2024",N/A,olivia.joshi1953@example.com
+1131,Rohan Smith,F,39,Australia,16,32,"March 13, 2022",,rohan.smith1131@example.com
+1600,liam singh,Female,54 yrs,India,106,77,27-01-2022,Silver,liam.singh1600@example.com
+1510,Ananya Singh,Male,53,United Kingdom,135,88,02/07/2022,Gold,ananya.singh1510@example.com
+1115,Karan Johnson,F,N/A,AUS,51,24,17-07-2022,Gold,karan.johnson1115@example.com
+1969,Arjun Joshi,female,61,INDIA,19,20,2023/07/02,Silver,arjun.joshi1969@example.com
+1995,Rahul Gupta,Female ,57,India,95,14,"January 19, 2024",Platinum,rahul.gupta1995@example.com
+1883,  DIYA REDDY , Male,27,India,77,83,2024/02/01,Platinum,diya.reddy1883@example.com
+1895,Rahul Joshi,Female ,24,-,75,54,01 Dec 2023,Platinum,rahul.joshi1895@example.com
+1272,Amit Joshi,MALE,23,India ,81,43,"February 01, 2024",Silver,NA
+1541,  PRIYA JOSHI ,female,42,Canada,89,29,"July 27, 2024",Gold,priya.joshi1541@example.com
+1314,Diya Patel,MALE,62,India,27,NA,12-03-2022,Silver,diya.patel1314@example.com
+1526,Emma Singh, Male,20,India ,72,10,"March 13, 2022",Silver,NA
+1285,Amit Khan,m,37,Australia,30,99,12-04-2023,Silver,amit.khan1285@example.com
+1130,Priya Patel,Female,51,Australia,67,60,09-01-2023,Platinum,priya.patel1130@example.com
+1396,Olivia Johnson,f,48,India,79,4,"April 05, 2022",NA,olivia.johnson1396@example.com
+1327,Sneha Khan, Male,53,india,121,56,24 Feb 2022,Silver,sneha.khan1327@example.com
+1806,Priya Smith,FEMALE,20,United States,109,15,06/08/2023,Platinum,priya.smith1806@example.com
+1210,  DIYA KHAN ,Female ,68,India,90,50,03 Oct 2023,Platinum,diya.khan1210@example.com
+1695,  KARAN SINGH ,Male,26,USA,103,59,18 May 2022,Gold,karan.singh1695@example.com
+1041,Priya Singh,m,54,IND,56,35,-,Gold,priya.singh1041@example.com
+1307,  KAVYA JOHNSON , Male,31,U.S.A,107,39,2024/03/18,Gold,kavya.johnson1307@example.com
+1374,Olivia Verma,Male,39,Canada,117,24,29 Dec 2023,Gold,olivia.verma1374@example.com
+1775,Amit Reddy,Female,57,USA,48,49,2024/07/27,Silver,amit.reddy1775@example.com
+1966,John Smith,Female ,56,India,28,10,2024/04/18,Gold,john.smith1966@example.com
+1273,Rohan Smith, Male,,India,131,24,2023/07/26,Gold,rohan.smith1273@example.com
+1009,Priya Smith,m,56,United Kingdom,38,71,"March 11, 2022",Platinum,priya.smith1009@example.com
+1646,Arjun Sharma,m,33,IND,65,6,,Gold,N/A
+1568,rahul verma,Male,49,,102,nan,"April 05, 2022",Silver,rahul.verma1568@example.com
+1398,Aarav Joshi,MALE,51,Australia,47,39,04 Jun 2022,nan,aarav.joshi1398@example.com
+1998,Amit Khan,male,69,India,117,97,28-01-2023,Gold,amit.khan1998@example.com
+1707,John Brown,N/A,69,India,73,41,24-01-2022,Platinum,john.brown1707@example.com
+1833,Ananya Singh,M,48,india,63,N/A,12 Mar 2023,Gold,ananya.singh1833@example.com
+1533,Emma Khan,Male,66,USA,103,51,05/15/2023,Platinum,emma.khan1533@example.com
+1566,Vivaan Singh,M,41,India,57,64,2022/10/03,Platinum,vivaan.singh1566@example.com
+1921,Karan Sharma,Female ,38,India,N/A,15,2022/09/15,Gold,karan.sharma1921@example.com
+1740,Aditya Verma,female,28,United Kingdom,80,4,"March 18, 2023",Gold,aditya.verma1740@example.com
+1492,  KAVYA JOSHI ,FEMALE,43,Canada,39,78,07/11/2023,Platinum,kavya.joshi1492@example.com
+1080,sneha johnson,Female,61,india,110,51,2023/09/28,Silver,sneha.johnson1080@example.com
+1610,  POOJA DAVIS ,FEMALE,NA,India,"$69,000",12,12/20/2023,Silver,pooja.davis1610@example.com
+1343,Amit Singh,Female,24,India,73,57,21-10-2023,Platinum,amit.singh1343@example.com
+1615,  ARJUN BROWN ,Female ,21,Canada,"$85,000",57,"July 25, 2022",Platinum,arjun.brown1615@example.com
+1050,rahul patel,Female ,24,India,"$72,000",91,2022/11/11,Gold,rahul.patel1050@example.com
+1251,Rohan Reddy,M,30 yrs,INDIA,67,15,15-11-2023,Gold,rohan.reddy1251@example.com
+1021,Neha Reddy,f,20,Canada,31,88,"September 16, 2022",Gold,neha.reddy1021@example.com
+1736,Pooja Reddy,f,250,U.K.,67,56,2023/10/10,Silver,pooja.reddy1736@example.com
+1136,Amit Smith,MALE,21,N/A,136,10,2022/07/01,Gold,amit.smith1136@example.com
+1537,Diya Joshi,MALE,25,United Kingdom,25,nan,11 Dec 2022,Silver,diya.joshi1537@example.com
+1931,Aarav Khan,f,22,USA,16,92,N/A,Gold,aarav.khan1931@example.com
+1967,John Smith,female,37,United Kingdom,43,72,22 Jun 2024,-,john.smith1967@example.com
+1698,Aarav Reddy,Female,25,uk,26,76,"February 13, 2024",Silver,aarav.reddy1698@example.com
+1383,Neha Johnson,Female ,36,USA,59,39,31 Aug 2023,Silver,neha.johnson1383@example.com
+1026,Aditya Smith,nan,20,India,32,12,2024/02/02,Platinum,aditya.smith1026@example.com
+1048,Karan Verma,female,49,United Kingdom,46,62,"July 25, 2023",Gold,-
+1792,Liam Joshi,MALE,63,India,138,9,2024/07/15,Gold,liam.joshi1792@example.com
+1175,rahul verma,F,18,USA,65,21,10 Apr 2023,Silver,rahul.verma1175@example.com
+1030,  ADITYA SHARMA ,Male,35,NA,nan,24,06-10-2022,Platinum,NA
+1154,Rahul Sharma,Male,65,IND,137,69,"December 04, 2022",Platinum,rahul.sharma1154@example.com
+1571,Aarav Davis,Female ,22,India,"$101,000",76,"April 18, 2024",Platinum,aarav.davis1571@example.com
+1834,Karan Patel, Male,21,India ,44,25,09/13/2023,Gold,karan.patel1834@example.com
+1778,Rahul Brown,Male,26 yrs,India,108,11,03/16/2023,Platinum,rahul.brown1778@example.com
+1162,Priya Khan,Female ,43,USA,63,3,nan,Platinum,priya.khan1162@example.com
+1245,Olivia Smith,Female ,63,india,59,35,13-03-2024,Platinum,olivia.smith1245@example.com
+1901,John Sharma,,45,USA,58,93,2022/02/07,Silver,john.sharma1901@example.com
+1159,Aditya Singh,F,37 yrs,India,39,14,02/13/2024,Silver,aditya.singh1159@example.com
+1531,Isha Gupta,Female ,22,IND,18,59,2022/03/05,Gold,isha.gupta1531@example.com
+1502,Kavya Smith,female,31,AUS,81,23,29 Aug 2024,Silver,kavya.smith1502@example.com
+1433,Ananya Patel,f,26,India,127,33,12-09-2022,Gold,ananya.patel1433@example.com
+1738,Diya Johnson,male,23,India,60,93,"May 16, 2022",Gold,N/A
+1900,Emma Davis,FEMALE,35,India,88,87,01-04-2024,Silver,emma.davis1900@example.com
+1815,Pooja Gupta,Female,63,Canada,108,59,01/04/2023,Gold,pooja.gupta1815@example.com
+1367,Liam Sharma,MALE,33,India,35,9,06 Apr 2024,Platinum,liam.sharma1367@example.com
+1943,Olivia Sharma,female,-5,India,119,20,-,Gold,olivia.sharma1943@example.com
+1055,  EMMA SMITH ,male,21,India,15,5,"April 29, 2024",Platinum,emma.smith1055@example.com
+1690,Rohan Patel,FEMALE,22,India,N/A,21,05/18/2023,Platinum,rohan.patel1690@example.com
+1025,Ananya Khan,female,60,US,71,,04-05-2023,Silver,ananya.khan1025@example.com
+1299,olivia reddy,m,45,UK,19,17,10/24/2022,Gold,olivia.reddy1299@example.com
+1557,amit reddy,F,64,Australia,34,11,"May 23, 2022",Platinum,amit.reddy1557@example.com
+1576,Arjun Johnson,male,34,India,110,54,"February 26, 2023",Silver,arjun.johnson1576@example.com
+1019,Ananya Verma,F,20,India,38,-,,Gold,ananya.verma1019@example.com
+1764,  KARAN SHARMA ,Female,49,INDIA,44,10,16-05-2024,Platinum,karan.sharma1764@example.com
+1255,Ananya Davis,F,51,India,57,35,11-09-2022,Silver,ananya.davis1255@example.com
+1226,Ananya Khan,m,68,Canada,37,N/A,13 Dec 2023,Gold,ananya.khan1226@example.com
+1420,Emma Reddy,FEMALE,42,Australia,28,64,06 Apr 2022,Platinum,emma.reddy1420@example.com
+1649,Neha Johnson,female,68,australia,51,97,NA,Gold,-
+1802,Kavya Davis,m,42,USA,89,39,2022/03/10,Silver,kavya.davis1802@example.com
+1223,Rahul Khan,F,67,nan,118,92,"November 13, 2023",Gold,rahul.khan1223@example.com
+1719,Olivia Singh, Male,39,United States,65,1,24-06-2022,Gold,olivia.singh1719@example.com
+1425,Rohan Reddy,Male,31,India,54,30,2024/08/28,Platinum,rohan.reddy1425@example.com
+1219,Diya Patel,Male,60,USA,80,6,24 Jan 2022,Silver,N/A
+1874,Olivia Sharma,M,66,australia,,NA,2022/11/25,Gold,NA
+1862,John Singh,FEMALE,33,Australia,118,59,07/17/2023,Gold,john.singh1862@example.com
+1172,Karan Khan,M,nan,UK,47,45,2022/11/13,Platinum,karan.khan1172@example.com
+1443,Aarav Brown, Male,66,India,100,92,"June 24, 2023",Gold,aarav.brown1443@example.com
+1677,ananya johnson,FEMALE,25,United Kingdom,84,52,2024/03/17,Platinum,ananya.johnson1677@example.com
+1287,arjun joshi,m,65,India,104,29,12-03-2022,Gold,arjun.joshi1287@example.com
+1067,Arjun Brown,F,NA,India,121,NA,"January 18, 2023",Silver,arjun.brown1067@example.com
+1454,Sneha Verma,MALE,30,Australia,103,78,2023/11/09,Platinum,sneha.verma1454@example.com
+1703,pooja smith,Male,53,India,"$83,000",28,2023/06/10,Gold,pooja.smith1703@example.com
+1072,Emma Gupta,MALE,28,USA,112,58,"December 08, 2023",Platinum,emma.gupta1072@example.com
+1793,  JOHN JOHNSON ,FEMALE,35,India,136,-,2024/05/01,Platinum,john.johnson1793@example.com
+1413,Sneha Patel,M,31,Canada,56,51,27-03-2022,Gold,sneha.patel1413@example.com
+1083,Neha Singh,m,250,Australia,111,1,"August 24, 2022",Platinum,neha.singh1083@example.com
+1989,Sneha Smith, Male,28,Australia,131,86,2023/01/05,Silver,sneha.smith1989@example.com
+1902,Rahul Brown,m,45,India,97,16,23-11-2023,Gold,rahul.brown1902@example.com
+1016,Pooja Reddy,Female,61,India,32,93,2022/04/21,Platinum,pooja.reddy1016@example.com
+1798,Sneha Patel,male,999,,30,62,2023/11/23,Silver,sneha.patel1798@example.com
+1536,Ananya Johnson,male,,india,78,67,N/A,Gold,ananya.johnson1536@example.com
+1627,diya johnson,M,48,india,15,42,02/25/2024,Silver,diya.johnson1627@example.com
+1452,Vivaan Singh,female,20,United States,46,74,18 Mar 2024,Platinum,vivaan.singh1452@example.com
+1625,Rohan Brown,FEMALE,nan,India,64,21,15-06-2023,Platinum,rohan.brown1625@example.com
+1405,Aarav Smith,male,27,India ,,3,23-03-2024,Gold,aarav.smith1405@example.com
+1491,John Smith,female,32,India,38,47,2024/06/01,Silver,john.smith1491@example.com
+1877,Emma Johnson,female,N/A,India,66,91,2023/03/17,Gold,emma.johnson1877@example.com
+1820,Neha Verma,FEMALE,33,USA,131,57,"April 11, 2022",Platinum,neha.verma1820@example.com
+1365,Ananya Singh,M,46,india,87,28,03/26/2024,Platinum,ananya.singh1365@example.com
+1460,amit joshi,male,44,India,96,89,04/29/2023,Platinum,amit.joshi1460@example.com
+1105,  PRIYA VERMA ,Female,,INDIA,24,11,04/04/2024,Silver,priya.verma1105@example.com
+1269,Pooja Brown,female,67,India,20,70,02 Oct 2022,Gold,pooja.brown1269@example.com
+1857,Liam Smith,Male,37,India,,48,"November 23, 2023",Silver,liam.smith1857@example.com
+1938,Rahul Singh, Male,46,usa,88,57,2022/11/07,Gold,rahul.singh1938@example.com
+1737,  KARAN REDDY ,FEMALE,44,canada,22,30,02/03/2023,Silver,karan.reddy1737@example.com
+1242,Olivia Khan,FEMALE,58,India,49,87,2022/06/12,Gold,olivia.khan1242@example.com
+1431,liam smith,M,250,Australia,130,96,02 May 2024,N/A,liam.smith1431@example.com
+1742,ananya davis,Female,-,India,72,62,"June 11, 2024",Gold,ananya.davis1742@example.com
+1204,Pooja Smith,F,57,United Kingdom,31,67,15-07-2022,Silver,NA
+1657,Aditya Johnson,Female ,62,India,31,50,2024/06/06,Platinum,aditya.johnson1657@example.com
+1596,Isha Verma,female,26,USA,20,35,05/12/2023,Platinum,isha.verma1596@example.com
+1631,Liam Reddy,F,47,India,33,48,"May 01, 2023",Silver,liam.reddy1631@example.com
+1097,John Brown,male,61,India,"$82,000",61,"November 12, 2023",Silver,john.brown1097@example.com
+1468,priya singh,Female ,37,india,133,34,10 Apr 2022,Gold,priya.singh1468@example.com
+1668,Emma Khan,female,53,INDIA,32,82,31-08-2022,Gold,emma.khan1668@example.com
+1493,Aditya Brown,F,19,U.S.A,102,18,NA,Silver,aditya.brown1493@example.com
+1167,Pooja Johnson,MALE,19,CAN,72,72,30-10-2022,Gold,pooja.johnson1167@example.com
+1699,priya brown,N/A,36,Australia,52,72,"November 26, 2022",Silver,priya.brown1699@example.com
+1904,Arjun Singh,Female ,30,India,105,77,14 Jul 2023,Platinum,arjun.singh1904@example.com
+1928,Diya Khan,m,24,United Kingdom,NA,59,16 Oct 2022,Silver,diya.khan1928@example.com
+1316,Diya Davis,female,33,USA,49,56,"February 26, 2022",Gold,diya.davis1316@example.com
+1362,Karan Reddy,Female ,21,India,113,80,26-07-2024,Platinum,karan.reddy1362@example.com
+1139,Aditya Patel,Male,56,India,125,8,07-03-2022,Silver,aditya.patel1139@example.com
+1277,John Johnson,m,52,India,23,25,03/13/2022,Silver,john.johnson1277@example.com
+1385,Diya Khan,Male,38,australia,62,6,2022/09/03,Gold,diya.khan1385@example.com
+1569,Amit Verma,F,65,INDIA,53,32,06/10/2022,Gold,amit.verma1569@example.com
+1871,Neha Reddy,m,250,IND,38,78,"June 01, 2022",Silver,neha.reddy1871@example.com
+1089,Priya Sharma,F,51,India,137,14,2023/01/25,Silver,priya.sharma1089@example.com
+1692,Olivia Sharma,Female ,64,Australia,23,59,03-11-2023,Gold,olivia.sharma1692@example.com
+1281,Rohan Singh,M,56 yrs,IND,74,71,17-01-2022,Gold,rohan.singh1281@example.com
+1461,Sneha Brown,Female ,59,United Kingdom,"$27,000",89,06/18/2022,Gold,sneha.brown1461@example.com
+1681,Rohan Verma,f,67,UK,55,19,07-07-2022,Gold,rohan.verma1681@example.com
+1954,Aditya Verma,Male,42,Australia,32,65,04/06/2024,Silver,aditya.verma1954@example.com
+1661,Diya Sharma,Male,50,India,119,13,03/09/2022,Gold,diya.sharma1661@example.com
+1203,Amit Smith,MALE,nan,Canada,57,83,08/10/2022,Silver,amit.smith1203@example.com
+1403,Olivia Davis,male,33,Australia,64,67,06-11-2022,Silver,olivia.davis1403@example.com
+1341,Aarav Verma,f,45,India,21,30,2022/10/25,Platinum,aarav.verma1341@example.com
+1366,Sneha Verma,FEMALE,18,USA,119,16,05/07/2023,Gold,sneha.verma1366@example.com
+1024,  AMIT SMITH ,f,61,USA,50,42,08-06-2024,Platinum,amit.smith1024@example.com
+1346,Rohan Joshi,male,69,US,77,40,"December 12, 2023",Silver,rohan.joshi1346@example.com
+1375,Liam Sharma,F,64,australia,52,74,27 May 2022,Gold,liam.sharma1375@example.com
+1335,Arjun Davis,MALE,45,Australia,129,61,2022/03/08,Gold,arjun.davis1335@example.com
+1311,  KARAN REDDY ,Female,45,India ,79,91,2023/04/28,Platinum,karan.reddy1311@example.com
+1988,Vivaan Reddy,MALE,29,USA,130,55,03 Sep 2023,Silver,vivaan.reddy1988@example.com
+1641,Rahul Verma,FEMALE,55,United Kingdom,120,75,"November 23, 2022",Gold,rahul.verma1641@example.com
+1354,Aditya Johnson,MALE,65,India,66,47,nan,Silver,aditya.johnson1354@example.com
+1405,Aarav Smith,male,27,India ,,3,23-03-2024,Gold,aarav.smith1405@example.com
+1241,Vivaan Verma,M,44,Canada,56,35,13 Oct 2023,Gold,vivaan.verma1241@example.com
+1667,Neha Johnson,FEMALE,57,Canada,"$53,000",21,03/21/2022,Gold,neha.johnson1667@example.com
+1319,rahul smith,F,41,United Kingdom,121,,11-04-2023,Gold,rahul.smith1319@example.com
+1808,Neha Verma, Male,43,India,nan,99,26-06-2024,Gold,neha.verma1808@example.com
+1263,  ARJUN JOHNSON ,Male,41,India,51,59,22 Aug 2022,Platinum,arjun.johnson1263@example.com
+1099,Emma Davis,female,20,Canada,900,93,29-02-2024,Silver,emma.davis1099@example.com
+1813,Liam Khan,FEMALE,-,United Kingdom,80,30,"February 17, 2023",Silver,liam.khan1813@example.com
+1980,Isha Johnson,f,59,INDIA,91,61,"May 14, 2023",Platinum,isha.johnson1980@example.com
+1952,Pooja Johnson,MALE,49,NA,21,N/A,09 Mar 2023,Silver,pooja.johnson1952@example.com
+1090,Priya Brown,Female ,25,India ,137,53,2024/01/20,Silver,priya.brown1090@example.com
+1516,  KARAN REDDY ,Male,66,India,114,70,05-11-2022,Silver,karan.reddy1516@example.com
+1332,  POOJA JOSHI ,m,0,india,48,80,"November 22, 2023",Gold,pooja.joshi1332@example.com
+1986,  SNEHA PATEL ,Female,59,Australia,-,31,05-05-2024,Silver,sneha.patel1986@example.com
+1434,Sneha Patel,MALE,47,INDIA,29,50,2022/12/21,Platinum,sneha.patel1434@example.com
+1453,Diya Brown,M,20,Canada,74,84,08 Sep 2024,-,diya.brown1453@example.com
+1925,Sneha Verma,male,36,India,56,,2022/12/15,Silver,sneha.verma1925@example.com
+1487,  AMIT VERMA ,M,26,Australia,82,22,02/26/2024,Platinum,amit.verma1487@example.com
+1659,Sneha Johnson,Male,61,India,67,N/A,2023/08/03,Gold,sneha.johnson1659@example.com
+1701,Isha Gupta,FEMALE,-,Australia,126,62,2024/06/09,Gold,isha.gupta1701@example.com
+1917,  ARJUN SMITH ,F,32 yrs,USA,28,33,01/31/2022,Platinum,arjun.smith1917@example.com
+1824,John Verma,f,63,USA,136,15,"May 14, 2022",Gold,john.verma1824@example.com
+1261,Diya Patel,female,31,india,43,99,05-05-2022,Silver,diya.patel1261@example.com
+1306,Karan Smith,M,52,nan,111,81,2022/12/20,Silver,karan.smith1306@example.com
+1975,priya davis, Male,47,india,115,,N/A,Silver,priya.davis1975@example.com
+1197,  KAVYA GUPTA ,MALE,55,India,84,93,11-09-2023,Silver,kavya.gupta1197@example.com
+1141,  KAVYA JOSHI ,F,63,NA,105,38,11/13/2022,Silver,kavya.joshi1141@example.com
+1595,  ISHA SINGH ,male,54,Canada,92,85,08/14/2024,Gold,isha.singh1595@example.com
+1123,Pooja Reddy,FEMALE,31,CAN,138,61,13-03-2024,Gold,pooja.reddy1123@example.com
+1495,Rahul Brown,N/A,39,India,53,77,09-10-2022,Platinum,rahul.brown1495@example.com
+1111,Vivaan Patel,Male,50,IND,15,55,14-05-2024,Silver,-
+1085,Aarav Brown,f,28,Australia,77,52,"November 04, 2023",Gold,aarav.brown1085@example.com
+1856,Arjun Joshi,female,62,Australia,101,59,05/28/2024,Platinum,arjun.joshi1856@example.com
+1514,Vivaan Joshi,Female ,0,United Kingdom,128,87,2022/04/12,Silver,vivaan.joshi1514@example.com
+1692,Olivia Sharma,Female ,64,Australia,23,59,03-11-2023,Gold,olivia.sharma1692@example.com
+1483,Diya Verma,Male,33 yrs,USA,119,30,08/04/2024,Gold,diya.verma1483@example.com
+1747,Ananya Khan,FEMALE,69,UK,110,43,13 Jan 2022,Platinum,ananya.khan1747@example.com
+1143,Vivaan Singh, Male,66,CAN,35,66,16 Jun 2023,Platinum,N/A
+1075,Isha Joshi,F,42,Canada,55,15,06/30/2024,Platinum,isha.joshi1075@example.com
+1079,Ananya Johnson,Female,NA,usa,45,80,2023/07/31,Silver,ananya.johnson1079@example.com
+1801,Ananya Sharma,male,20,U.S.A,N/A,13,01 May 2024,Gold,ananya.sharma1801@example.com
+1274,Kavya Davis,F,53,USA,54,46,23 Apr 2024,Platinum,kavya.davis1274@example.com
+1397,Arjun Reddy,male,50,USA,51,94,20-07-2023,Gold,arjun.reddy1397@example.com
+1155,Vivaan Brown,m,33,United States,43,80,"January 08, 2022",Gold,vivaan.brown1155@example.com
+1192,Emma Singh,Female,32,india,57,91,17 Feb 2022,Platinum,emma.singh1192@example.com
+1243,Neha Davis,male,68,India,118,91,07 Jul 2024,Silver,neha.davis1243@example.com
+1188,Emma Gupta, Male,49,Australia,41,13,"August 22, 2024",Silver,emma.gupta1188@example.com
+1051,Kavya Khan,f,44,US,55,43,02/19/2023,Platinum,kavya.khan1051@example.com
+1039,  ADITYA BROWN , Male,40,India,53,99,2023/03/12,Platinum,aditya.brown1039@example.com
+1419,Pooja Davis,m,62,CAN,"$104,000",56,2024/09/08,Platinum,pooja.davis1419@example.com
+1964,Aditya Smith,male,-,India,44,28,07-12-2023,Gold,aditya.smith1964@example.com
+1209,Liam Smith,Male,32,India,43,49,18 Oct 2022,-,liam.smith1209@example.com
+1376,  NEHA SMITH ,M,67,India,88,67,05/14/2024,Platinum,neha.smith1376@example.com
+1464,Vivaan Brown,M,20,India,96,30,23 Apr 2022,Platinum,nan
+1471,Pooja Joshi,Female,64,AUS,65,59,"January 16, 2022",Platinum,pooja.joshi1471@example.com
+1518,John Sharma,-,20,Australia,22,67,20-07-2023,Platinum,NA
+1076,Aarav Davis, Male,26,India ,17,38,N/A,Gold,aarav.davis1076@example.com
+1249,Pooja Sharma,f,34,Canada,129,90,"March 04, 2022",Gold,pooja.sharma1249@example.com
+1560,Arjun Patel,FEMALE,62 yrs,NA,NA,14,2022/04/16,Platinum,arjun.patel1560@example.com
+1303,Isha Davis,Male,54,uk,31,18,06/15/2022,Platinum,isha.davis1303@example.com
+1583,Sneha Patel,male,44,India,35,,2023/09/13,Platinum,sneha.patel1583@example.com
+1812,Aditya Reddy,f,51,India,45,65,23 Mar 2024,Platinum,aditya.reddy1812@example.com
+1336,Isha Joshi,F,69,canada,68,7,2022/07/08,Silver,isha.joshi1336@example.com
+1012,emma khan,FEMALE,59,USA,125,6,14 Feb 2024,Gold,emma.khan1012@example.com
+1782,Vivaan Johnson,FEMALE,35,United Kingdom,89,50,2022/05/19,Silver,vivaan.johnson1782@example.com
+1486,Liam Gupta, Male,62,IND,61,18,07/08/2024,Platinum,
+1463,Liam Brown,N/A,20,INDIA,88,71,26-08-2022,Silver,liam.brown1463@example.com
+1539,karan khan,Female ,54,Canada,,81,2022/11/22,Silver,karan.khan1539@example.com
+1628,Ananya Johnson, Male,48,India,37,4,"September 09, 2023",Silver,ananya.johnson1628@example.com
+1282,Aarav Sharma,m,56,India,"$126,000",71,10/31/2022,Silver,aarav.sharma1282@example.com
+1254,Rahul Johnson,Male,59,USA,900,56,06/26/2023,Platinum,rahul.johnson1254@example.com
+1708,Ananya Joshi,FEMALE,65,India,83,32,2022/11/25,Gold,ananya.joshi1708@example.com
+1745,Liam Smith,Female ,28,U.K.,102,50,17-05-2024,Silver,liam.smith1745@example.com
+1785,pooja joshi,male,55,India ,120,57,29 Aug 2022,Gold,pooja.joshi1785@example.com
+1508,Pooja Reddy, Male,42,India,N/A,8,04-05-2023,Platinum,pooja.reddy1508@example.com
+1578,emma khan,N/A,59,CAN,39,93,"April 01, 2022",Gold,emma.khan1578@example.com
+1263,  ARJUN JOHNSON ,Male,41,India,51,59,22 Aug 2022,Platinum,arjun.johnson1263@example.com
+1220,Isha Singh,nan,40,India,35,35,07/26/2024,Silver,isha.singh1220@example.com
+1426,Ananya Davis, Male,60,IND,124,25,03/01/2024,Platinum,ananya.davis1426@example.com
+1370,Rohan Verma,Female ,50,India,80,29,"February 27, 2022",Silver,rohan.verma1370@example.com
+1869,John Smith,MALE,19,usa,130,92,01/18/2024,Gold,john.smith1869@example.com
+1070,Aarav Johnson,MALE,nan,India,"$27,000",NA,09/12/2024,Platinum,aarav.johnson1070@example.com
+1547,Rahul Smith,male,53,India,88,50,"November 22, 2023",Gold,rahul.smith1547@example.com
+1581,Vivaan Brown,MALE,33,Canada,39,54,-,Silver,vivaan.brown1581@example.com
+1022,Olivia Gupta,MALE,21,U.K.,"$20,000",46,"October 20, 2022",Platinum,olivia.gupta1022@example.com
+1078,Isha Smith,male,26,INDIA,90,2,07/04/2022,Silver,isha.smith1078@example.com
+1548,Karan Sharma,Female ,62,United Kingdom,"$120,000",5,2023/12/11,Platinum,karan.sharma1548@example.com
+1323,Liam Davis,f,46,india,72,50,05/01/2022,Platinum,liam.davis1323@example.com
+1749,Pooja Davis,MALE,NA,India,123,92,"December 30, 2022",Gold,pooja.davis1749@example.com
+1406,  ROHAN VERMA ,Female,26,india,126,39,"July 05, 2024",Gold,N/A
+1817,Aarav Reddy, Male,30,United Kingdom,124,41,25 May 2024,Gold,aarav.reddy1817@example.com
+1126,Vivaan Johnson,female,61,USA,78,74,"September 02, 2022",Platinum,nan
+1229,Amit Reddy,f,26,Australia,58,9,01/05/2022,Platinum,amit.reddy1229@example.com
+1758,Ananya Gupta,N/A,49,Australia,31,53,03/31/2023,Silver,ananya.gupta1758@example.com
+1043,Karan Johnson,FEMALE,39 yrs,US,109,40,17-12-2022,Gold,karan.johnson1043@example.com
+1517,Ananya Khan,Female ,43,IND,58,53,2022/10/01,Silver,ananya.khan1517@example.com
+1573,Diya Verma, Male,56,USA,76,24,2022/01/31,Silver,diya.verma1573@example.com
+1577,Aditya Reddy,Female,46,United Kingdom,25,58,08-02-2022,Platinum,aditya.reddy1577@example.com
+1882,Liam Johnson,female,31,USA,139,98,2022/09/22,Silver,liam.johnson1882@example.com
+1622,  KAVYA GUPTA ,male,18,USA,139,5,22 Jul 2024,NA,kavya.gupta1622@example.com
+1744,Emma Sharma,m,19,,55,46,06 Feb 2022,Silver,emma.sharma1744@example.com
+1375,Liam Sharma,F,64,australia,52,74,27 May 2022,Gold,liam.sharma1375@example.com
+1206,Aditya Davis,Male,64,India,115,46,2024/08/17,Gold,aditya.davis1206@example.com
+1317,Rohan Verma,F,54,U.S.A,137,54,2024/02/22,Platinum,rohan.verma1317@example.com
+1068,Amit Smith,m,51,USA,-,50,19 Aug 2022,Silver,amit.smith1068@example.com
+1007,Vivaan Sharma,m,62,Australia,46,50,08 Oct 2022,Gold,vivaan.sharma1007@example.com
+1494,Vivaan Khan,FEMALE,35,U.K.,47,21,2022/12/12,Silver,vivaan.khan1494@example.com
+1781,Isha Brown,female,20,INDIA,121,20,"May 29, 2024",Gold,isha.brown1781@example.com
+1501,  VIVAAN SINGH ,MALE,45,United States,-,94,2022/05/02,Platinum,vivaan.singh1501@example.com
+1369,Arjun Khan,m,68,India,130,NA,NA,Silver,arjun.khan1369@example.com
+1809,Arjun Davis,male,22 yrs,India,63,48,"February 19, 2022",Silver,arjun.davis1809@example.com
+1260,Sneha Smith,f,59 yrs,Australia,18,24,2024/08/01,Silver,sneha.smith1260@example.com
+1283,  PRIYA JOSHI ,Female,38,nan,36,82,19-08-2023,Platinum,
+1635,Rohan Singh,male,39,Australia,27,76,"May 18, 2024",Silver,rohan.singh1635@example.com
+1591,Neha Reddy,Female,56,INDIA,101,9,11-01-2022,Silver,neha.reddy1591@example.com
+1970,Vivaan Johnson,MALE,25,USA,116,7,2023/12/01,Gold,
+1475,Sneha Davis,f,68,USA,121,6,30 Aug 2022,Gold,sneha.davis1475@example.com
+1456,emma khan,female,21,India,23,14,2022/07/14,Silver,emma.khan1456@example.com
+1321,Vivaan Patel,m,23,INDIA,97,32,"February 16, 2024",Silver,vivaan.patel1321@example.com
+1941,Diya Davis,f,26,India,105,26,"March 26, 2024",Gold,diya.davis1941@example.com
+1435,Neha Singh,m,34,India,88,53,"September 03, 2023",Gold,neha.singh1435@example.com
+1664,Ananya Patel,MALE,46,India ,"$62,000",45,"October 02, 2022",Gold,ananya.patel1664@example.com
+1300,Amit Brown,NA,19,India,"$26,000",84,07/03/2022,Platinum,amit.brown1300@example.com
+1949,Sneha Patel,FEMALE,18,India ,48,93,11 Jan 2023,Gold,N/A
+1437,Emma Singh,female,40,India,96,41,"March 28, 2024",Platinum,emma.singh1437@example.com
+1676,Priya Reddy,Female ,69,Australia,61,27,02 Jun 2024,Silver,priya.reddy1676@example.com
+1346,Rohan Joshi,male,69,US,77,40,"December 12, 2023",Silver,rohan.joshi1346@example.com
+1439,Vivaan Smith,MALE,34,Australia,58,42,03/16/2022,Gold,vivaan.smith1439@example.com
+1326,  AARAV REDDY ,MALE,27,CAN,64,40,23-05-2022,Platinum,aarav.reddy1326@example.com
+1404,Karan Smith,Female ,34,India,132,53,11-07-2024,Silver,karan.smith1404@example.com
+1266,Arjun Smith,f,19,Canada,138,88,09-04-2022,Gold,arjun.smith1266@example.com
+1565,Diya Joshi,f,46,United Kingdom,127,10,04-02-2022,Silver,diya.joshi1565@example.com
+1603,karan johnson,female,60,USA,54,1,21 Apr 2023,Silver,karan.johnson1603@example.com
+1897,Diya Singh,F,47,USA,121,3,"September 21, 2022",Platinum,diya.singh1897@example.com
+1279,Aditya Patel,m,18,Canada,106,38,02/08/2022,Gold,aditya.patel1279@example.com
+1656,  OLIVIA PATEL ,FEMALE,30,India,39,22,04/28/2024,Silver,olivia.patel1656@example.com
+1836,Diya Johnson,f,25,India,80,85,02/26/2024,Gold,diya.johnson1836@example.com
+1733,Amit Khan,Female,54,United Kingdom,110,84,"August 10, 2023",Silver,amit.khan1733@example.com
+1712,Amit Johnson,Female,0,India,114,94,23 Dec 2022,Silver,amit.johnson1712@example.com
+1554,Kavya Reddy,MALE,50,India,84,65,2023/04/29,Platinum,kavya.reddy1554@example.com
+1827,Rahul Singh,NA,23,NA,39,16,"June 23, 2023",Silver,rahul.singh1827@example.com
+1976,Ananya Brown, Male,20,India,115,55,"January 17, 2024",Gold,ananya.brown1976@example.com
+1985,Amit Sharma,f,51,usa,39,14,2024/08/14,Platinum,amit.sharma1985@example.com
+1232,Rohan Khan,Female,56,U.S.A,130,49,NA,Platinum,rohan.khan1232@example.com
+1246,Ananya Khan,M,69,India,49,23,28-11-2022,Gold,ananya.khan1246@example.com
+1168,Liam Brown,Male,38,USA,37,20,02/20/2024,Platinum,liam.brown1168@example.com
+1503,Amit Gupta,N/A,29,India ,139,4,"May 27, 2023",Platinum,amit.gupta1503@example.com
+1333,Aarav Khan,M,40,USA,122,39,2022/08/20,Gold,aarav.khan1333@example.com
+1275,Isha Johnson,male,57,India,,61,07/17/2023,Silver,isha.johnson1275@example.com
+1898,Aditya Gupta,M,63,India,87,95,NA,Platinum,aditya.gupta1898@example.com
+1776,Isha Reddy,female,24,United States,20,94,02 Aug 2024,Platinum,isha.reddy1776@example.com
+1427,Emma Davis,female,52,India,47,82,"September 02, 2024",Gold,emma.davis1427@example.com
+1542,Emma Singh,m,30,india,93,17,08/17/2024,Platinum,emma.singh1542@example.com
+1751,Olivia Gupta,female,66,US,20,88,12/27/2023,Gold,olivia.gupta1751@example.com
+1763,Olivia Johnson,FEMALE,18,India,27,20,19 May 2022,Gold,olivia.johnson1763@example.com
+1163,Ananya Brown,MALE,62,canada,85,29,2022/08/13,Gold,ananya.brown1163@example.com
+1150,  ROHAN GUPTA ,Male,62,canada,63,54,05/19/2024,Silver,rohan.gupta1150@example.com
+1227,  VIVAAN JOSHI ,female,23,India,71,31,08/19/2023,Silver,vivaan.joshi1227@example.com
+1686,Priya Singh,f,45,India,105,44,07 Jun 2022,Gold,priya.singh1686@example.com
+1095,kavya smith,Female ,35,USA,134,44,2022/11/11,Platinum,kavya.smith1095@example.com
+1769,Liam Johnson,MALE,21,IND,29,47,06/02/2023,Silver,liam.johnson1769@example.com
+1222,Isha Davis,MALE,46,IND,79,88,"October 29, 2022",Gold,isha.davis1222@example.com
+1598,Olivia Johnson,F,55,India,15,68,"April 25, 2023",Gold,olivia.johnson1598@example.com
+1700,Rahul Sharma,male,68,United Kingdom,17,38,"January 28, 2023",Silver,rahul.sharma1700@example.com
+1474,Priya Gupta,MALE,28,India,NA,18,08/12/2024,Silver,priya.gupta1474@example.com
+1505,Pooja Johnson, Male,49,Canada,17,53,2023/02/18,Platinum,pooja.johnson1505@example.com
+1602,Karan Joshi,f,56,India,"$133,000",99,2024/07/31,Silver,karan.joshi1602@example.com
+1961,Olivia Reddy,m,61 yrs,US,"$62,000",18,10/11/2022,Gold,olivia.reddy1961@example.com
+1035,neha singh,F,21,India,68,3,06-09-2022,Platinum,neha.singh1035@example.com
+1218,Olivia Davis, Male,56,USA,57,66,06-07-2022,Silver,olivia.davis1218@example.com
+1073,Rahul Verma,M,57,India,119,18,2023/12/19,Gold,rahul.verma1073@example.com
+1818,  ISHA BROWN , Male,31,India,56,92,05/21/2023,Gold,isha.brown1818@example.com
+1221,  POOJA SHARMA ,nan,51,India ,28,30,2022/10/09,Gold,pooja.sharma1221@example.com
+1214,Rohan Johnson,male,63,India,104,61,"November 28, 2022",nan,rohan.johnson1214@example.com
+1946,Diya Smith,male,24,australia,105,13,2023/07/07,Gold,diya.smith1946@example.com
+1395,  AMIT BROWN ,FEMALE,29,Canada,78,54,2023/08/02,Gold,amit.brown1395@example.com
+1873,Pooja Reddy,M,49,Australia,22,74,"September 17, 2024",Gold,pooja.reddy1873@example.com
+1368,  SNEHA BROWN ,MALE,41,INDIA,32,58,"June 23, 2022",Gold,sneha.brown1368@example.com
+1013,Priya Joshi,F,30,IND,101,60,10/20/2023,NA,priya.joshi1013@example.com
+1934,Priya Khan,NA,67,Canada,118,32,"September 12, 2023",Gold,priya.khan1934@example.com
+1344,  VIVAAN GUPTA ,Female,47,USA,47,45,"November 03, 2023",Gold,vivaan.gupta1344@example.com
+1199,Pooja Gupta,male,59,India,134,57,2022/06/08,Silver,pooja.gupta1199@example.com
+1726,John Brown,Male,58,India,74,32,09 Aug 2023,Platinum,john.brown1726@example.com
+1697,Aarav Singh,F,42,India,24,8,01-06-2024,Gold,-
+1235,Neha Johnson,male,51,India,47,38,02 Feb 2024,Gold,neha.johnson1235@example.com
+1696,Ananya Johnson,m,53,USA,N/A,7,2023/08/13,Platinum,ananya.johnson1696@example.com
+1421,Neha Davis,FEMALE,67 yrs,United Kingdom,105,80,09/19/2023,Platinum,neha.davis1421@example.com
+1912,Emma Patel,MALE,,India,82,34,,Gold,emma.patel1912@example.com
+1963,Pooja Singh,Female ,25,USA,138,83,2022/12/07,Gold,pooja.singh1963@example.com
+1609,sneha johnson,Female ,30,India,124,61,"March 26, 2022",Silver,sneha.johnson1609@example.com
+1745,Liam Smith,Female ,28,U.K.,102,2,17-05-2024,Silver,liam.smith1745@example.com
+1298,John Smith, Male,53,India,111,66,08 May 2024,Silver,john.smith1298@example.com
+1064,Isha Johnson,Female ,54,USA,79,64,06-03-2022,Silver,isha.johnson1064@example.com
+1735,Ananya Reddy,MALE,-5,Canada,118,65,26 Nov 2022,Silver,ananya.reddy1735@example.com
+1608,Neha Brown,FEMALE,48,India,75,59,"September 26, 2024",Silver,neha.brown1608@example.com
+1014,Liam Gupta,F,34,AUS,76,94,13-08-2023,Gold,liam.gupta1014@example.com
+1840,Amit Johnson,f,46,United Kingdom,131,71,30 Apr 2024,Gold,amit.johnson1840@example.com
+1436,Sneha Sharma,M,23,Australia,131,99,2022/01/13,Platinum,sneha.sharma1436@example.com
+1018,Rohan Reddy, Male,43,Canada,34,,21 Mar 2022,Platinum,rohan.reddy1018@example.com
+1765,Isha Gupta,male,47,India,69,32,04/28/2023,Gold,isha.gupta1765@example.com
+1959,Diya Gupta,Female,52,Canada,129,61,"October 22, 2022",Platinum,diya.gupta1959@example.com
+1759,Liam Patel,Male,47,Australia,71,54,"October 25, 2022",Platinum,liam.patel1759@example.com
+1780,Vivaan Singh,f,53,India,nan,13,26-09-2022,Silver,vivaan.singh1780@example.com
+1349,Pooja Gupta,m,56,India,110,31,23-04-2023,Platinum,pooja.gupta1349@example.com
+1208,Vivaan Reddy,Female,55,India,132,75,31 Jan 2024,Silver,vivaan.reddy1208@example.com
+1091,Aditya Verma,m,44,INDIA,107,88,"July 30, 2022",Gold,aditya.verma1091@example.com
+1308,Priya Gupta,F,30,USA,"$114,000",74,05/04/2022,Silver,priya.gupta1308@example.com
+1342,Pooja Singh,MALE,25,Canada,67,61,"September 13, 2024",Gold,pooja.singh1342@example.com
+1381,  POOJA JOSHI ,M,68,India,132,17,2022/10/18,Platinum,pooja.joshi1381@example.com
+1345,Arjun Reddy,Female,27 yrs,Australia,61,29,06/23/2022,Platinum,arjun.reddy1345@example.com
+1472,Olivia Joshi,FEMALE,-5,India ,900,46,2022/05/13,Platinum,olivia.joshi1472@example.com
+1885,arjun singh,Female ,50,India,15,13,17-02-2022,Platinum,arjun.singh1885@example.com
+1908,Pooja Reddy,M,26,India,113,91,05 Feb 2022,Platinum,pooja.reddy1908@example.com
+1927,amit smith,female,36,INDIA,64,74,22 Jan 2023,Platinum,amit.smith1927@example.com
+1552,Kavya Singh,M,62,India,19,36,"March 30, 2024",Gold,kavya.singh1552@example.com
+1599,Priya Joshi,female,61,Canada,134,-,"May 13, 2022",Silver,priya.joshi1599@example.com
+1694,Diya Smith,Female ,38,United Kingdom,122,24,"March 06, 2024",Platinum,
+1033,Ananya Khan,MALE,56,US,48,36,2024/02/09,Platinum,ananya.khan1033@example.com
+1373,Sneha Johnson,m,41,India,43,36,"July 28, 2024",Gold,sneha.johnson1373@example.com
+1658,amit davis,F,-5,canada,86,81,22-05-2023,Platinum,amit.davis1658@example.com
+1671,Ananya Joshi,FEMALE,57,India,26,35,07/07/2022,Silver,ananya.joshi1671@example.com
+1173,Diya Johnson,female,38,India,78,86,2024/07/18,Platinum,diya.johnson1173@example.com
+1936,priya sharma,F,26,INDIA,89,29,10/29/2022,Silver,priya.sharma1936@example.com
+1937,Rahul Verma,m,37,IND,135,16,2023/04/29,Silver,rahul.verma1937@example.com
+1409,  EMMA PATEL ,Female,18,Canada,47,56,"June 10, 2023",Gold,emma.patel1409@example.com
+1914,Rohan Reddy,Female ,58,USA,90,16,26 Jul 2024,Platinum,rohan.reddy1914@example.com
+1992,Vivaan Johnson,F,40 yrs,US,80,47,03/27/2024,Silver,vivaan.johnson1992@example.com
+1201,Rahul Singh,MALE,63,USA,99,44,"July 27, 2024",Platinum,rahul.singh1201@example.com
+1894,Isha Patel,FEMALE,54,India ,-,33,11 Nov 2023,Silver,isha.patel1894@example.com
+1293,John Joshi,,41 yrs,USA,76,34,03-02-2022,Silver,john.joshi1293@example.com
+1861,Olivia Joshi,FEMALE,56,USA,,51,12/29/2023,Gold,olivia.joshi1861@example.com
+1584,  ADITYA KHAN ,male,39,India,"$103,000",8,"December 22, 2023",Silver,aditya.khan1584@example.com
+1862,John Singh,FEMALE,33,Australia,118,50,07/17/2023,Gold,john.singh1862@example.com
+1511,rahul khan,Female,35,India ,"$52,000",-,10/03/2022,Gold,rahul.khan1511@example.com
+2000,Kavya Davis,Female,32,USA,77,10,04 May 2024,Silver,kavya.davis2000@example.com
+1930,Amit Reddy,female,67,india,42,26,01/22/2024,Gold,amit.reddy1930@example.com
+1968,Emma Sharma,Male,N/A,CAN,57,61,17-07-2023,Silver,emma.sharma1968@example.com
+1845,kavya joshi,male,56,India,108,50,"October 01, 2022",Silver,kavya.joshi1845@example.com
+1619,Arjun Gupta,Male,24,Australia,94,90,17-11-2022,Silver,arjun.gupta1619@example.com
+1490,Arjun Gupta,female,-5,India,63,36,"April 25, 2022",Silver,arjun.gupta1490@example.com
+1864,Ananya Reddy,Female,37,USA,104,21,07/12/2023,Gold,ananya.reddy1864@example.com
+1965,Neha Verma,Female,60,United Kingdom,133,74,2022/03/23,Silver,neha.verma1965@example.com
+1960,Pooja Sharma,Male,27,United States,133,87,07/19/2023,Gold,pooja.sharma1960@example.com
+1134,Karan Joshi,F,57,U.K.,77,5,"February 14, 2023",Platinum,karan.joshi1134@example.com
+1061,Kavya Verma,Female,58,AUS,33,54,"April 15, 2023",Gold,kavya.verma1061@example.com
+1691,Rahul Singh,f,58,United Kingdom,15,37,03/28/2023,Platinum,rahul.singh1691@example.com
+1027,Sneha Johnson,m,22,AUS,nan,-,03/25/2023,Silver,sneha.johnson1027@example.com
+1906,  OLIVIA SINGH ,F,-5,India,95,15,01-01-2022,Platinum,olivia.singh1906@example.com
+1101,sneha khan,f,,India,26,nan,"July 26, 2022",Gold,sneha.khan1101@example.com
+1532,Emma Sharma,Male,18,India,30,nan,"August 17, 2022",Platinum,emma.sharma1532@example.com
+1589,  VIVAAN REDDY ,FEMALE,62,IND,90,81,08/26/2022,Silver,vivaan.reddy1589@example.com
+1665,Emma Singh,female,45,Australia,54,55,25-11-2023,Platinum,emma.singh1665@example.com
+1777,Sneha Davis, Male,35,United Kingdom,56,40,07-06-2023,Platinum,sneha.davis1777@example.com
+1789,  ANANYA REDDY ,Female ,42,Canada,53,54,2022/09/05,Platinum,ananya.reddy1789@example.com
+1521,Rohan Smith,male,62,India ,138,44,"January 05, 2022",Silver,rohan.smith1521@example.com
+1364,  OLIVIA DAVIS ,FEMALE,28,India,135,85,15 Sep 2022,Silver,olivia.davis1364@example.com
+1310,Sneha Patel,M,62,AUS,90,45,06 Jul 2022,Silver,sneha.patel1310@example.com
+1796,Olivia Sharma,male,28,-,38,21,2022/04/21,Gold,olivia.sharma1796@example.com
+1951,Vivaan Patel,male,65,Australia,56,40,20 Nov 2023,Gold,vivaan.patel1951@example.com
+1829,ananya smith,FEMALE,49,Australia,129,12,04/19/2023,Gold,ananya.smith1829@example.com
+1605,Sneha Johnson,F,24,India,41,61,2023/03/23,Silver,sneha.johnson1605@example.com
+1253,rahul brown,MALE,21,India,137,71,2022/10/03,Platinum,rahul.brown1253@example.com
+1545,Diya Verma,f,29,India,70,22,2022/06/23,Gold,diya.verma1545@example.com
+1482,Diya Gupta,Female ,18,India,52,10,"June 17, 2024",Silver,diya.gupta1482@example.com
+1442,  KAVYA VERMA ,M,44,India ,59,51,"October 02, 2022",Gold,kavya.verma1442@example.com
+1648,Ananya Joshi,Female ,52,United Kingdom,25,95,12 Mar 2024,Silver,ananya.joshi1648@example.com
+1477,Priya Gupta,F,43,INDIA,132,26,31-08-2022,Platinum,priya.gupta1477@example.com
+1023,Vivaan Davis, Male,63,Australia,82,68,14 Nov 2022,Gold,vivaan.davis1023@example.com
+1063,Diya Johnson,male,25,IND,94,62,2023/01/13,Platinum,diya.johnson1063@example.com
+1149,Kavya Singh,FEMALE,53 yrs,india,122,37,"April 07, 2022",Silver,kavya.singh1149@example.com
+1484,Vivaan Singh,F,23,India,N/A,84,17 Jul 2023,Silver,nan
+1728,Ananya Johnson, Male,47,Canada,125,11,2023/08/20,Gold,-
+1990,arjun smith,F,66,India,125,56,2022/05/10,Silver,arjun.smith1990@example.com
+1787,Pooja Gupta,M,28,India,85,64,"October 12, 2023",Platinum,pooja.gupta1787@example.com
+1258,Pooja Reddy,Male,46 yrs,Canada,26,,11/20/2023,Gold,pooja.reddy1258@example.com
+1053,Karan Singh,male,44,India ,110,96,"January 25, 2023",Platinum,karan.singh1053@example.com
+1243,Neha Davis,male,68,India,118,91,07 Jul 2024,Silver,neha.davis1243@example.com
+1174,Sneha Joshi,female,27,United Kingdom,59,34,"July 25, 2022",Gold,sneha.joshi1174@example.com
+1036,Neha Reddy, Male,56,USA,19,23,04/02/2022,Silver,neha.reddy1036@example.com
+1179,Emma Patel,FEMALE,-5,IND,"$72,000",9,2024/03/10,Gold,emma.patel1179@example.com
+1680,Arjun Gupta,FEMALE,NA,usa,23,5,"June 05, 2023",Silver,arjun.gupta1680@example.com
+1739,Kavya Verma,Female ,18,usa,58,23,08-01-2023,Platinum,kavya.verma1739@example.com
+1121,Rohan Verma,male,18,US,105,81,19 Aug 2022,Gold,rohan.verma1121@example.com
+1930,Amit Reddy,female,67,india,42,26,01/22/2024,Gold,amit.reddy1930@example.com
+1276,Aditya Gupta,male,55,India,111,21,NA,Silver,aditya.gupta1276@example.com
+1045,  RAHUL SHARMA , Male,54,INDIA,66,81,16-08-2023,Platinum,nan
+1301,John Khan,MALE,57,INDIA,49,7,12/03/2022,Platinum,john.khan1301@example.com
+1837,  ADITYA SINGH ,Female,66,india,32,87,17-12-2023,Gold,aditya.singh1837@example.com
+1077,Karan Smith,M,54,usa,137,33,29 Oct 2022,Platinum,karan.smith1077@example.com
+1721,Karan Brown,M,22,INDIA,86,98,"May 11, 2024",Silver,NA
+1369,Arjun Khan,m,68,India,130,NA,NA,Silver,arjun.khan1369@example.com
+1907,Amit Sharma,male,33,India,"$50,000",47,01/31/2022,Platinum,amit.sharma1907@example.com
+1213,vivaan reddy,-,41,USA,66,46,"August 03, 2023",Gold,vivaan.reddy1213@example.com
+1268,Sneha Patel,m,37,AUS,131,63,2022/02/12,Gold,sneha.patel1268@example.com
+1312,Rahul Smith,f,36,australia,"$122,000",92,28 Nov 2022,Silver,rahul.smith1312@example.com
+1729,Emma Davis,MALE,41,India,29,42,"May 06, 2022",Silver,emma.davis1729@example.com
+1445,Kavya Joshi,Female ,25,IND,107,25,02/03/2022,Platinum,kavya.joshi1445@example.com
+1504,Isha Brown,Female,-5,IND,111,72,08-07-2023,Gold,isha.brown1504@example.com
+1496,Karan Sharma,M,40,USA,93,19,"March 12, 2024",Platinum,karan.sharma1496@example.com
+1034,Karan Joshi,f,34,AUS,49,15,2024/08/06,NA,karan.joshi1034@example.com
+1010,  OLIVIA SHARMA ,MALE,45,India,29,28,"March 26, 2022",Platinum,olivia.sharma1010@example.com
+1689,Rohan Brown,Male,66 yrs,US,15,76,2023/11/30,Silver,rohan.brown1689@example.com
+1161,aditya johnson,FEMALE,-,India,65,38,27-08-2022,Silver,aditya.johnson1161@example.com
+1286,Liam Patel,FEMALE,20,AUS,110,57,"September 23, 2024",Platinum,liam.patel1286@example.com
+1296,Amit Singh,FEMALE,44,india,139,80,"December 13, 2023",Gold,amit.singh1296@example.com
+1617,Sneha Davis,Male,59,India,51,79,17-04-2023,Gold,sneha.davis1617@example.com
+1825,Arjun Gupta,female,58,United Kingdom,"$77,000",52,2023/06/25,Platinum,-
+1626,Karan Johnson, Male,69,United Kingdom,63,69,2023/07/01,Gold,karan.johnson1626@example.com
+1278,Olivia Reddy,FEMALE,58,India,110,82,02/16/2024,Platinum,olivia.reddy1278@example.com
+1993,Rohan Gupta,Male,32,India,138,82,2022/08/20,Platinum,rohan.gupta1993@example.com
+1604,Aarav Joshi,m,34,Canada,109,49,11/16/2022,Silver,aarav.joshi1604@example.com
+1485,Sneha Brown,m,39,U.S.A,"$73,000",53,15 Dec 2023,Silver,sneha.brown1485@example.com
+1497,Aditya Patel,male,46,Canada,NA,77,05 Sep 2023,Platinum,aditya.patel1497@example.com
+1183,Neha Gupta,male,53,India,27,64,"June 19, 2022",Silver,neha.gupta1183@example.com
+1134,Karan Joshi,F,57,U.K.,77,5,"February 14, 2023",Platinum,karan.joshi1134@example.com
+1828,Aditya Smith,female,69,india,82,67,02/24/2022,Gold,aditya.smith1828@example.com
+1495,Rahul Brown,N/A,39,India,53,77,09-10-2022,Platinum,rahul.brown1495@example.com
+1685,Vivaan Reddy,MALE,36,INDIA,79,54,"January 10, 2023",Gold,vivaan.reddy1685@example.com
+1745,Liam Smith,Female ,28,U.K.,102,2,17-05-2024,Silver,liam.smith1745@example.com
+1091,Aditya Verma,m,44,INDIA,107,88,"July 30, 2022",Gold,aditya.verma1091@example.com
+1037,Rohan Johnson,Female,64,india,100,91,2023/08/06,Silver,rohan.johnson1037@example.com
+1157,John Singh, Male,24,INDIA,103,92,2022/03/29,Platinum,john.singh1157@example.com
+1003,Priya Singh,FEMALE,47,India,19,63,03 Oct 2023,Platinum,priya.singh1003@example.com
+1755,Kavya Patel,female,50,India,41,15,2023/10/21,Silver,kavya.patel1755@example.com
+1509,Rahul Johnson,NA,62,IND,"$48,000",57,11/06/2023,Gold,rahul.johnson1509@example.com
+1498,Liam Brown,Male,58,USA,63,50,2024/05/29,Silver,liam.brown1498@example.com
+1309,Amit Verma,m,39,India,115,7,"January 31, 2023",Platinum,amit.verma1309@example.com
+1290,Aarav Verma,MALE,50,US,53,29,07-04-2024,Silver,aarav.verma1290@example.com
+1958,Priya Davis,Female ,45,India,61,71,"July 21, 2024",Gold,priya.davis1958@example.com
+1561,Pooja Sharma,FEMALE,33,Australia,76,48,09/28/2023,Gold,pooja.sharma1561@example.com
+1415,Priya Gupta,male,48,India,nan,31,22 Aug 2022,Silver,priya.gupta1415@example.com
+1422,Amit Gupta,f,69,India,N/A,97,2022/12/18,Platinum,amit.gupta1422@example.com
+1142,rohan khan,m,35,uk,122,2,01/17/2022,Platinum,rohan.khan1142@example.com
+1224,  PRIYA GUPTA , Male,52,USA,81,82,2022/09/13,Silver,nan
+1865,Aditya Smith,female,61,USA,124,,20 Jun 2024,Silver,aditya.smith1865@example.com
+1184,Isha Joshi,Female ,41,NA,121,89,05-07-2024,Silver,NA
+1844,Amit Verma,m,61,Australia,39,1,NA,Platinum,amit.verma1844@example.com
+1109,Priya Sharma,M,66,australia,79,33,31-08-2023,Silver,priya.sharma1109@example.com
+1050,rahul patel,Female ,24,India,"$72,000",91,2022/11/11,Gold,rahul.patel1050@example.com
+1673,Karan Sharma,Female,NA,United Kingdom,41,95,11/30/2022,Platinum,karan.sharma1673@example.com
+1849,Aditya Gupta,Female ,45,India,34,60,"December 12, 2022",Silver,aditya.gupta1849@example.com
+1512,Kavya Gupta,f,29,India,80,79,2024/03/15,Gold,kavya.gupta1512@example.com
+1913,Sneha Joshi,male,-,Australia,18,69,"October 23, 2022",Silver,sneha.joshi1913@example.com
+1732,Pooja Reddy,M,65,India,"$100,000",13,11/27/2022,Silver,pooja.reddy1732@example.com
+1612,  SNEHA PATEL ,M,25,United Kingdom,55,25,2022/02/17,Silver,sneha.patel1612@example.com
+1997,Pooja Khan,f,46,India,108,85,07-12-2022,Platinum,pooja.khan1997@example.com
+1893,Neha Gupta,f,63,USA,22,13,nan,Silver,neha.gupta1893@example.com
+1748,Neha Johnson,m,37,USA,46,25,"June 13, 2022",Silver,neha.johnson1748@example.com
+1971,Arjun Reddy,m,61,India,121,74,07/19/2022,Silver,-
+1888,Emma Khan,male,39,India,"$82,000",17,12/31/2022,Gold,emma.khan1888@example.com
+1118,Liam Brown, Male,48,UK,31,46,04 Aug 2022,Gold,liam.brown1118@example.com
+1854,Aditya Brown,MALE,26,United Kingdom,23,68,2022/03/28,Gold,aditya.brown1854@example.com
+1002,Karan Patel,F,56,India ,120,4,09 Apr 2024,Gold,karan.patel1002@example.com
+1114,John Patel,M,33,Australia,137,3,2023/09/10,Gold,john.patel1114@example.com
+1546,Karan Khan,m,0,INDIA,NA,88,10/04/2023,Platinum,karan.khan1546@example.com
+1687,liam patel,m,40,USA,133,76,"July 11, 2022",Silver,liam.patel1687@example.com
+1766,Sneha Reddy,female,66,India,33,55,2024/07/11,Platinum,sneha.reddy1766@example.com
+1166,Olivia Verma,f,23,Canada,100,8,10/22/2023,Gold,olivia.verma1166@example.com
+1185,Emma Davis,MALE,39,IND,21,78,"June 27, 2022",Silver,emma.davis1185@example.com
+1275,Isha Johnson,male,57,India,,61,07/17/2023,Silver,isha.johnson1275@example.com
+1819,Amit Davis,f,25,india,81,39,2023/12/25,Platinum,amit.davis1819@example.com
+1705,  ADITYA JOSHI ,M,65,INDIA,106,31,13 Jun 2024,Platinum,aditya.joshi1705@example.com
+1434,Sneha Patel,MALE,47,INDIA,29,50,2022/12/21,Platinum,sneha.patel1434@example.com
+1384,  AMIT DAVIS , Male,64,Australia,85,38,27 Jan 2022,Gold,amit.davis1384@example.com
+1562,Rahul Davis,m,31,U.S.A,67,12,10/27/2023,Silver,rahul.davis1562@example.com
+1863,Vivaan Joshi,Male,62,AUS,126,58,2022/06/29,Platinum,vivaan.joshi1863@example.com
+1177,Olivia Brown,female,34,india,52,20,16 Jan 2024,Platinum,olivia.brown1177@example.com
+1380,Rahul Sharma,MALE,46,IND,900,51,2022/10/16,Gold,rahul.sharma1380@example.com
+1105,  PRIYA VERMA ,Female,,INDIA,24,11,04/04/2024,Silver,priya.verma1105@example.com
+1520,Pooja Sharma,FEMALE,41,India,68,52,"February 12, 2022",Silver,pooja.sharma1520@example.com
+1831,  NEHA REDDY ,male,36,INDIA,"$58,000",33,10-09-2023,Silver,neha.reddy1831@example.com
+1508,Pooja Reddy, Male,42,India,N/A,8,04-05-2023,Platinum,pooja.reddy1508@example.com
+1414,Arjun Davis,m,59,Australia,104,89,"January 04, 2022",Silver,arjun.davis1414@example.com
+1623,Priya Brown,m,66,Canada,118,20,03/16/2024,Platinum,priya.brown1623@example.com
+1873,Pooja Reddy,M,49,Australia,22,74,"September 17, 2024",Gold,pooja.reddy1873@example.com
+1859,Liam Johnson,f,45,India,47,34,04 Mar 2023,Silver,liam.johnson1859@example.com
+1642,Amit Verma,F,20,india,19,29,,Platinum,amit.verma1642@example.com
+1259,arjun davis,M,46,USA,90,67,04-01-2024,Silver,arjun.davis1259@example.com
+1835,Isha Brown,female,39,India,137,26,2022/03/06,Platinum,isha.brown1835@example.com
+1663,  KAVYA VERMA ,MALE,27,United Kingdom,34,86,"April 28, 2023",Gold,kavya.verma1663@example.com
+1338,Emma Sharma,male,-5,USA,55,57,18 Mar 2022,Gold,emma.sharma1338@example.com
+1399,rahul singh, Male,N/A,usa,23,93,2023/07/23,Silver,rahul.singh1399@example.com
+1606,Emma Singh,F,64,India ,73,7,13-09-2022,Silver,emma.singh1606@example.com
+1481,Priya Johnson,M,25,india,73,98,2023/10/20,Gold,priya.johnson1481@example.com
+1918,John Khan,FEMALE,43,United Kingdom,49,25,21-01-2022,Silver,john.khan1918@example.com
+1007,Vivaan Sharma,m,62,Australia,46,50,08 Oct 2022,Gold,vivaan.sharma1007@example.com
+1876,Rahul Verma,female,24,uk,98,9,19 Nov 2022,Gold,rahul.verma1876@example.com
+1660,  POOJA VERMA ,MALE,-,India ,77,73,"August 12, 2022",Gold,pooja.verma1660@example.com
+1473,sneha sharma, Male,41,india,76,80,03/25/2023,Silver,sneha.sharma1473@example.com
+1790,Pooja Verma,MALE,57,India,89,98,2024/01/11,Platinum,pooja.verma1790@example.com
+1257,Sneha Johnson,f,29,U.K.,55,6,"September 17, 2023",Platinum,sneha.johnson1257@example.com
+1969,Arjun Joshi,female,61,INDIA,19,20,2023/07/02,Silver,arjun.joshi1969@example.com
+1953,Olivia Joshi,Female ,21,United Kingdom,112,20,"March 17, 2024",N/A,olivia.joshi1953@example.com

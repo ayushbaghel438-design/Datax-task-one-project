@@ -1,0 +1,50 @@
+{
+  "rows_raw": 1060,
+  "cols_raw": 10,
+  "nulls_before": 266,
+  "nulls_after_fake_null_fix": 324,
+  "exact_duplicates_removed": 45,
+  "duplicate_customer_id_removed": 15,
+  "unique_gender_after": [
+    "Female",
+    "Male"
+  ],
+  "unique_country_after": [
+    "Australia",
+    "Canada",
+    "India",
+    "USA",
+    "United Kingdom"
+  ],
+  "unparseable_dates": 30,
+  "invalid_age_set_to_nan": 30,
+  "income_outliers_capped": 8,
+  "income_upper_limit": 202.0,
+  "missing_before_imputation": {
+    "customer_id": 0,
+    "full_name": 0,
+    "gender": 35,
+    "age": 80,
+    "country": 25,
+    "annual_income_k": 45,
+    "spending_score": 40,
+    "signup_date": 30,
+    "membership": 20,
+    "email": 60
+  },
+  "rows_clean": 1000,
+  "cols_clean": 10,
+  "nulls_after": 0,
+  "dtypes_final": {
+    "customer_id": "int64",
+    "full_name": "string",
+    "gender": "category",
+    "age": "int64",
+    "country": "category",
+    "annual_income_k": "float64",
+    "spending_score": "int64",
+    "signup_date": "datetime64[us]",
+    "membership": "category",
+    "email": "string"
+  }
+}
